@@ -44,6 +44,9 @@ class Settings:
     # Which roads count as highways
     min_speed_mph: float = 55
     min_aadt: float = 30000
+    # "all": every road meeting the speed and traffic rule (the paper's rule).
+    # "limited": only roads FDOT records as full or partial access control, plus roads it has no record for.
+    road_access: str = "all"
 
     # Receptors and traffic (ASSUMPTIONS)
     receptor_buffer_m: float = 300        # only homes within this distance of a highway

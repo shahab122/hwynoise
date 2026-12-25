@@ -41,6 +41,26 @@
    "n_homes_shown": 3490
   },
   {
+   "key": "okaloosa",
+   "name": "Okaloosa",
+   "bbox": [
+    -86.79997,
+    30.40838,
+    -86.56828,
+    30.72542
+   ],
+   "summary": {
+    "hotspots": 16.0,
+    "noisy_units": 238.0,
+    "passing": 7.0,
+    "protected": 112.0,
+    "cost_musd": 5.7,
+    "median_cost_per_unit": 48228.0
+   },
+   "n_hotspots": 16,
+   "n_homes_shown": 880
+  },
+  {
    "key": "orange",
    "name": "Orange",
    "bbox": [
@@ -62,5 +82,5 @@
   }
  ],
  "home_min_db": 60,
- "version": "1.0.0"
+ "version": "0.2.0"
 }

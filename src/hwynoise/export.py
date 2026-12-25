@@ -11,7 +11,7 @@ from pathlib import Path
 import numpy as np, pandas as pd, geopandas as gpd
 
 HOME_MIN_DB = 60          # homes below this level are left out of the map
-KEEP = ["hotspot", "rank", "group", "group_rank", "group_top10_share", "status", "passes", "ROADWAY", "side",
+KEEP = ["hotspot", "rank", "group", "group_rank", "group_top10_share", "status", "passes", "ROADWAY", "road_access", "side",
         "impacted_units", "units_p05", "units_p95", "mean_leq", "max_leq", "nearest_m", "multi_unit_share",
         "mobile_home_share", "high_rise_share", "mount", "height_ft", "length_ft", "cost", "benefited_units",
         "impacted_protected", "cost_per_benefited", "max_reduction", "fdot_recommended", "ok_noise", "ok_goal", "ok_cost"]

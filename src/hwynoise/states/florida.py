@@ -19,6 +19,7 @@ URL = dict(
     traffic=f"{FDOT}/Truck_Volume_TDA/FeatureServer/0",
     speed=f"{FDOT}/Maximum_Speed_Limit_TDA/FeatureServer/0",
     lanes=f"{FDOT}/Number_of_Lanes_TDA/FeatureServer/0",   # optional: estimated if unavailable
+    access=f"{FDOT}/Access_Control_Type_TDA/FeatureServer/0",   # RCI feature 122, RDACCESS; optional
     barriers="https://sagittarius.at.geoplan.ufl.edu/arcgis/rest/services/fgdl/FDOT_various/MapServer/4",
     parcels="https://services9.arcgis.com/Gh9awoU677aKree0/arcgis/rest/services/Florida_Statewide_Cadastral/FeatureServer/0")
 
@@ -80,6 +81,37 @@ class Florida:
             lanes = None
         return traffic, speed, lanes
 
+    def access(self, county: County, cache: arcgis.Cache):
+        """FDOT access control type (RCI feature 122): 1 full, 2 partial, 3 none. None if unavailable."""
+        try:
+            return cache.get("access", lambda: arcgis.query(URL["access"], county.crs, f"COUNTYDOT='{county.code}'"))
+        except Exception as e:
+            print("Access control layer unavailable, so road access will be 'not recorded'.", e)
+            return None
+
+    @staticmethod
+    def access_label(t, access):
+        """Access control over most of each segment's length: full, partial, none, or not recorded."""
+        names = {"1": "full", "2": "partial", "3": "none"}
+        if access is None or not len(access):
+            return np.array(["not recorded"] * len(t), object)
+        a = access.assign(code=access["ACCESS_CON"].astype(str).str.strip())
+        groups = {k: g for k, g in a.groupby(a["ROADWAY"].astype(str))}
+        out = []
+        for r in t.itertuples():
+            g = groups.get(str(r.ROADWAY))
+            if g is None:
+                out.append("not recorded"); continue
+            ov = (np.minimum(g["END_POST"], r.END_POST) - np.maximum(g["BEGIN_POST"], r.BEGIN_POST)).clip(lower=0)
+            seg = max(float(r.END_POST) - float(r.BEGIN_POST), 1e-9)
+            by = ov.groupby(g["code"].values).sum()
+            # the segment's majority type, unless more of it is unrecorded than recorded
+            if by.sum() < 0.5 * seg or by.max() <= 0:
+                out.append("not recorded")
+            else:
+                out.append(names.get(by.idxmax(), "not recorded"))
+        return np.array(out, object)
+
     @staticmethod
     def overlay_value(t, other, col, how):
         """Value of `col` on the same roadway over the same mileposts."""
@@ -105,9 +137,11 @@ class Florida:
                 out.append(np.average(v[ok], weights=ov[ok]))
         return np.array(out, float)
 
-    def roads(self, county: County, cache, s: Settings, area="county", test_bbox=None, raw=None, verbose=True):
-        """Screened highways with worst-hour volumes by vehicle class."""
+    def roads(self, county: County, cache, s: Settings, area="county", test_bbox=None, raw=None, access=None, verbose=True):
+        """Screened highways with worst-hour volumes by vehicle class, labelled by FDOT access control."""
         traffic, speed, lanes = raw if raw is not None else self.raw_roads(county, cache)
+        if access is None and raw is None:
+            access = self.access(county, cache)
         if verbose:
             print(f"{len(traffic)} traffic segments, year {', '.join(str(int(y)) for y in sorted(traffic['YEAR_'].unique()))}; {len(speed)} speed segments")
         roads = traffic.copy()
@@ -126,10 +160,25 @@ class Florida:
         if len(lost) and verbose:
             mx = lost.groupby('ROADWAY').AADT.max().sort_values(ascending=False)
             print(f"Skipped {len(mx)} busy roads with no posted speed (check that none are highways): " + ", ".join(f"{k} ({int(v):,})" for k, v in mx.items()))
-        roads = roads[(roads.speed_mph >= s.min_speed_mph) & (roads.AADT >= s.min_aadt)].explode(index_parts=False)
+        roads = roads[(roads.speed_mph >= s.min_speed_mph) & (roads.AADT >= s.min_aadt)].copy()
+        roads["road_access"] = self.access_label(roads, access)
+        if verbose and len(roads):
+            mi = (roads.length / 1609.34).groupby(roads.road_access).sum()
+            print("Access control of screened roads (miles): " + ", ".join(f"{k} {v:.1f}" for k, v in mi.items()))
+            other = roads[~roads.road_access.isin(["full", "partial"])]
+            if len(other):
+                o = other.assign(mi=other.length / 1609.34).groupby(["ROADWAY", "road_access"]).agg(mi=("mi", "sum"), AADT=("AADT", "max"), mph=("speed_mph", "max"))
+                print("  Without full or partial access control: " + "; ".join(
+                    f"{rw} ({ac}, {r.mi:.1f} mi, {r.mph:.0f} mph, AADT {r.AADT:,.0f})" for (rw, ac), r in o.iterrows()))
+        if s.road_access == "limited":
+            roads = roads[roads.road_access != "none"]
+        elif s.road_access != "all":
+            raise ValueError("road_access must be 'all' or 'limited'")
+        roads = roads.explode(index_parts=False)
         roads = roads[roads.length > 1].reset_index(drop=True)
         if not len(roads):
-            raise NoHighways(f"No roads in {county.name} County meet {s.min_speed_mph:g} mph and {s.min_aadt:,.0f} vehicles a day.")
+            extra = " with access control" if s.road_access == "limited" else ""
+            raise NoHighways(f"No roads in {county.name} County meet {s.min_speed_mph:g} mph and {s.min_aadt:,.0f} vehicles a day{extra}.")
         if area == "test":
             if test_bbox:
                 tb = gpd.GeoSeries([box(*test_bbox)], crs=4326).to_crs(county.crs).iloc[0]

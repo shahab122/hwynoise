@@ -1,6 +1,10 @@
 # Changelog
 
-## 0.1.1 (unreleased)
+## 0.2.0 (unreleased)
+- Road type: every screened road segment, home and hotspot is labelled with FDOT's access control type (RCI feature 122: full, partial, none, or not recorded). The run prints the miles of each type and lists screened roads without access control.
+- New option `--road-access limited` (Settings.road_access) leaves out roads FDOT records as having no access control. The default, `all`, keeps the paper's rule (55 mph and 30,000 vehicles a day).
+- Summary table: new row "Hotspots on roads without access control".
+- Dashboard: "Road type" filter (limited-access highways / other high-speed roads), access control shown for each hotspot and in the CSV download; wording no longer calls every screened road limited-access.
 - Fix: dashboard export could write empty map shapes and infinite county extents on some JupyterHub setups, where PROJ returned infinite coordinates for the NAD83 to WGS84 step. The export now converts with the inverse map projection only (no datum grids) and stops with a clear error if coordinates are not valid longitude/latitude.
 
 ## 0.1.0 (2026-12-25)

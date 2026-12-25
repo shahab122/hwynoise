@@ -60,3 +60,29 @@ def test_export_dashboard(run, tmp_path):
     for layer in ("hotspots", "walls", "homes"):
         g = json.load(open(tmp_path / "site" / "data" / "synthetic" / f"{layer}.geojson"))
         assert all(f["geometry"] is not None for f in g["features"]), layer
+
+
+def test_access_label():
+    import pandas as pd
+    from hwynoise.states.florida import Florida
+    t = pd.DataFrame(dict(ROADWAY=["A", "A", "B", "C", "A"], BEGIN_POST=[0., 7., 0., 0., 9.], END_POST=[5., 9., 2., 1., 12.]))
+    acc = pd.DataFrame(dict(ROADWAY=["A", "A", "B"], ACCESS_CON=["3", "1", "1"], BEGIN_POST=[0., 7.944, 1.5], END_POST=[7.944, 30., 2.]))
+    lab = list(Florida.access_label(t, acc))
+    # A 0-5: none; A 7-9: mostly full (1.056 of 2 mi) ; B: only 0.5 of 2 mi recorded -> not recorded; C: no record; A 9-12: full
+    assert lab == ["none", "full", "not recorded", "not recorded", "full"]
+    assert list(Florida.access_label(t, None)) == ["not recorded"] * 5
+
+
+def test_limited_roads_only(tmp_path):
+    from dataclasses import replace
+    from hwynoise.settings import Settings
+    from hwynoise.states.florida import Florida, County, synthetic
+    traffic, speed, lanes, *_ = synthetic()
+    c = County("FL", "Broward", "86", "EPSG:26917")
+    none = traffic[["ROADWAY", "BEGIN_POST", "END_POST", "geometry"]].assign(ACCESS_CON="3")
+    r = Florida().roads(c, None, Settings(), raw=(traffic, speed, lanes), access=none, verbose=False)
+    assert set(r.road_access) == {"none"}
+    import pytest
+    from hwynoise.states.florida import NoHighways
+    with pytest.raises(NoHighways):
+        Florida().roads(c, None, replace(Settings(), road_access="limited"), raw=(traffic, speed, lanes), access=none, verbose=False)

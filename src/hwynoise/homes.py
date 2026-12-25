@@ -75,7 +75,8 @@ def to_points(h, roads, s: Settings, crs, verbose=True):
                                                             mobile_home=("mobile_home", "max"))
     homes["multi_unit"] |= homes.units >= s.multi_unit_min
     homes = gpd.GeoDataFrame(homes, geometry=gpd.points_from_xy(homes.x, homes.y), crs=crs)
-    near = gpd.sjoin_nearest(homes, roads[["ROADWAY", "geometry"]], distance_col="dist", max_distance=s.receptor_buffer_m)
+    cols = ["ROADWAY", "road_access"] if "road_access" in roads else ["ROADWAY"]
+    near = gpd.sjoin_nearest(homes, roads[cols + ["geometry"]], distance_col="dist", max_distance=s.receptor_buffer_m)
     homes = near[~near.index.duplicated()].rename(columns={"index_right": "road_i"}).reset_index(drop=True)
     if not len(homes):
         raise RuntimeError("No homes found near these highways.")

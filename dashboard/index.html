@@ -63,7 +63,7 @@ button:hover{background:#f3f4f6}
 <body>
 <div id="app">
 <header>
-  <div><h1>Florida Highway Noise Hotspots</h1><div class="sub">Screening of unprotected homes near limited-access highways, and the walls that could pass FDOT criteria</div></div>
+  <div><h1>Florida Highway Noise Hotspots</h1><div class="sub">Screening of unprotected homes near Florida's high-speed highways, and the walls that could pass FDOT criteria</div></div>
   <nav><a href="#" id="aboutLink">About and method</a><a href="https://github.com/shahab122/hwynoise" target="_blank" rel="noopener">Code and data</a></nav>
 </header>
 <aside id="panel">
@@ -84,6 +84,11 @@ button:hover{background:#f3f4f6}
   <div class="row" id="fGroup">
     <span class="chip on" data-v="Ground-level homes">Ground-level homes</span>
     <span class="chip on" data-v="Multi-unit buildings">Multi-unit buildings</span>
+  </div>
+  <div class="small" style="margin:10px 0 4px">Road type (FDOT access control)</div>
+  <div class="row" id="fRoad">
+    <span class="chip on" data-v="limited" title="Interstates, Turnpike and expressways: full or partial access control, or not recorded by FDOT">Limited-access highways</span>
+    <span class="chip on" data-v="other" title="55 mph or more and 30,000 vehicles a day, but with driveways and side streets (no access control), e.g. US 98">Other high-speed roads</span>
   </div>
   <label class="cb" style="margin-top:10px"><input type="checkbox" id="fFdot"> Only hotspots facing an FDOT-recommended wall</label>
   <div class="small" style="margin-top:8px">At least <b id="minUnitsV">0</b> noisy housing units</div>
@@ -124,7 +129,8 @@ button:hover{background:#f3f4f6}
 
 <dialog id="about" style="max-width:640px;border:1px solid var(--line);border-radius:10px;padding:18px 20px">
   <h3 style="margin-top:0">About and method</h3>
-  <p>For each county, the screening estimates worst-hour traffic noise at every home within 300 m of a limited-access highway (posted speed 55 mph or more, AADT 30,000 or more), using FHWA Traffic Noise Model reference emission levels, FDOT traffic counts, the statewide parcel file, existing walls and shielding by rows of homes.</p>
+  <p>For each county, the screening estimates worst-hour traffic noise at every home within 300 m of a high-speed highway (posted speed 55 mph or more and AADT 30,000 or more), using FHWA Traffic Noise Model reference emission levels, FDOT traffic counts, the statewide parcel file, existing walls and shielding by rows of homes.</p>
+  <p>Most of these roads are limited-access highways: interstates, Florida's Turnpike and toll expressways. A few are high-speed state roads that FDOT records as having no access control, such as US 98 in Okaloosa County, where driveways and side streets often leave no room for a continuous wall. Each hotspot is labelled with FDOT's access control type (Roadway Characteristics Inventory, feature 122), and the "Road type" filter separates the two.</p>
   <p>Unprotected housing units at or above 66 dB(A) are grouped into hotspots. For each hotspot, roadside walls of 10–22 ft and shoulder walls are tested against FDOT criteria (PD&amp;E Manual Part 2, Chapter 18, 2024): at least 5 dB reduction at two or more impacted receptors, the 7 dB design goal, and $64,000 per benefited receptor at $40 per square foot. Ranks come from 500 Monte Carlo draws of model and traffic uncertainty.</p>
   <p>Validated against 863 TNM receptors from three published noise studies: RMSE 4.0 dB(A) in Broward (bias +1.7) and 4.9 dB(A) on SR 429 in Orange County (bias +4.2, largest near the road). The model tends to flag homes rather than miss them.</p>
   <p class="small">Data: FDOT traffic and roadway characteristics, Florida Department of Revenue parcels, FDOT noise barrier inventory (FGDL). Basemaps: Esri World Light Gray Canvas (Esri, HERE, Garmin, © OpenStreetMap contributors) and Esri World Imagery.</p>
@@ -139,7 +145,7 @@ const BASE = {
 const C = {pass:"#257de0", fail:"#f47230", "not assessed":"#8a8f98"};
 const fmt = (v,d=0)=> v==null||isNaN(v) ? "–" : Number(v).toLocaleString("en-US",{maximumFractionDigits:d,minimumFractionDigits:d});
 const money = v => v==null||!isFinite(v) ? "–" : "$"+fmt(v);
-const S = {index:null, data:{}, county:"all", cls:new Set(["pass","fail","not assessed"]), grp:new Set(["Ground-level homes","Multi-unit buildings"]), fdot:false, minUnits:0, sortK:"rank", sortDir:1, sel:null, rows:[]};
+const S = {index:null, data:{}, county:"all", cls:new Set(["pass","fail","not assessed"]), grp:new Set(["Ground-level homes","Multi-unit buildings"]), road:new Set(["limited","other"]), fdot:false, minUnits:0, sortK:"rank", sortDir:1, sel:null, rows:[]};
 
 (function(){ // MapLibre needs WebGL; say so instead of hanging on "Loading…"
   let ok=false; try{const c=document.createElement("canvas"); ok=!!(c.getContext("webgl2")||c.getContext("webgl"));}catch(e){}
@@ -168,8 +174,10 @@ async function loadCounty(c){
 }
 const fc = feats => ({type:"FeatureCollection", features:feats});
 
+const roadType = p => p.road_access==="none" ? "other" : "limited";
+const ACCESS = {full:"full access control (limited-access)", partial:"partial access control", none:"no access control (driveways and side streets)", "not recorded":"access control not recorded by FDOT"};
 function keep(p){
-  return S.cls.has(p.class) && S.grp.has(p.group) && (!S.fdot || p.fdot_recommended) && (p.impacted_units||0) >= S.minUnits;
+  return S.cls.has(p.class) && S.grp.has(p.group) && S.road.has(roadType(p)) && (!S.fdot || p.fdot_recommended) && (p.impacted_units||0) >= S.minUnits;
 }
 function selectedCounties(){ return S.county==="all" ? S.index.counties : S.index.counties.filter(c=>c.key===S.county); }
 
@@ -234,7 +242,7 @@ function select(uid, fly){
     <dl>
      <dt>Overall rank</dt><dd>${p.rank}</dd>
      <dt>Group</dt><dd>${p.group}, rank ${p.group_rank} (top 10 in ${fmt(100*(p.group_top10_share||0))}% of draws)</dd>
-     <dt>Highway</dt><dd>FDOT roadway ${p.ROADWAY}, ${p.side==="L"?"left":"right"} side</dd>
+     <dt>Highway</dt><dd>FDOT roadway ${p.ROADWAY}, ${p.side==="L"?"left":"right"} side${p.road_access?`<br>${ACCESS[p.road_access]||p.road_access}`:""}</dd>
      <dt>Noisy units</dt><dd>${fmt(p.impacted_units)} (90% range ${fmt(p.units_p05)}–${fmt(p.units_p95)})</dd>
      <dt>Level</dt><dd>mean ${fmt(p.mean_leq,1)}, max ${fmt(p.max_leq,1)} dB(A)</dd>
      <dt>Nearest home</dt><dd>${fmt(p.nearest_m)} m from centerline</dd>
@@ -256,7 +264,7 @@ async function setCounty(key){
 }
 
 function chips(id,set){document.querySelectorAll(`#${id} .chip`).forEach(ch=>ch.onclick=()=>{const v=ch.dataset.v; set.has(v)?set.delete(v):set.add(v); ch.classList.toggle("on",set.has(v)); refresh();});}
-chips("fClass",S.cls); chips("fGroup",S.grp);
+chips("fClass",S.cls); chips("fGroup",S.grp); chips("fRoad",S.road);
 document.getElementById("fFdot").onchange=e=>{S.fdot=e.target.checked; refresh();};
 document.getElementById("minUnits").oninput=e=>{S.minUnits=+e.target.value; document.getElementById("minUnitsV").textContent=e.target.value; refresh();};
 const vis=(ids,on)=>ids.forEach(i=>map.setLayoutProperty(i,"visibility",on?"visible":"none"));
@@ -265,7 +273,7 @@ document.getElementById("lWall").onchange=e=>vis(["wall-pass","wall-fail"],e.tar
 document.getElementById("lHome").onchange=e=>{vis(["homes"],e.target.checked); document.getElementById("homeLegend").style.display=e.target.checked?"block":"none";};
 document.getElementById("aboutLink").onclick=e=>{e.preventDefault(); document.getElementById("about").showModal();};
 
-const COLS=["countyName","hotspot","rank","group","group_rank","group_top10_share","status","ROADWAY","side","impacted_units","units_p05","units_p95","mean_leq","max_leq","nearest_m","multi_unit_share","mobile_home_share","mount","height_ft","length_ft","max_reduction","impacted_protected","benefited_units","cost","cost_per_benefited","fdot_recommended"];
+const COLS=["countyName","hotspot","rank","group","group_rank","group_top10_share","status","ROADWAY","road_access","side","impacted_units","units_p05","units_p95","mean_leq","max_leq","nearest_m","multi_unit_share","mobile_home_share","mount","height_ft","length_ft","max_reduction","impacted_protected","benefited_units","cost","cost_per_benefited","fdot_recommended"];
 function download(name, text, type){const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob([text],{type})); a.download=name; a.click(); setTimeout(()=>URL.revokeObjectURL(a.href),1000);}
 document.getElementById("dlCsv").onclick=()=>{
   const esc=v=>v==null?"":/[",\n]/.test(String(v))?`"${String(v).replace(/"/g,'""')}"`:v;
@@ -289,7 +297,7 @@ map.on("load", async ()=>{
 
   const pop=new maplibregl.Popup({closeButton:false,closeOnClick:false,offset:8});
   map.on("mousemove","hot-fill",e=>{map.getCanvas().style.cursor="pointer"; const p=e.features[0].properties;
-    pop.setLngLat(e.lngLat).setHTML(`<b>${p.countyName} hotspot ${p.hotspot}</b> · rank ${p.rank}<br>${fmt(p.impacted_units)} noisy units, mean ${fmt(p.mean_leq,1)} dB(A)<br>${p.status}`).addTo(map);});
+    pop.setLngLat(e.lngLat).setHTML(`<b>${p.countyName} hotspot ${p.hotspot}</b> · rank ${p.rank}<br>${fmt(p.impacted_units)} noisy units, mean ${fmt(p.mean_leq,1)} dB(A)<br>${p.status}${p.road_access==="none"?"<br><i>road without access control</i>":""}`).addTo(map);});
   map.on("mouseleave","hot-fill",()=>{map.getCanvas().style.cursor=""; pop.remove();});
   map.on("click","hot-fill",e=>select(e.features[0].properties.uid,false));
   map.on("mousemove","homes",e=>{const p=e.features[0].properties; map.getCanvas().style.cursor="pointer";

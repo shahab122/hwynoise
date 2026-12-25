@@ -90,7 +90,8 @@ def run_county(county: str, state: str = "FL", area: str = "county", root="hwyno
     if synthetic:
         from .states.florida import synthetic as synth
         traffic, speed, lanes, raw_parcels, barriers_raw = synth(c.crs, s.seed)
-        run.roads = ad.roads(c, cache, s, area="county", raw=(traffic, speed, lanes), verbose=verbose)
+        access = traffic[["ROADWAY", "BEGIN_POST", "END_POST", "geometry"]].assign(ACCESS_CON="1")
+        run.roads = ad.roads(c, cache, s, area="county", raw=(traffic, speed, lanes), access=access, verbose=verbose)
         parcels = ad.standard_parcels(raw_parcels)
         run.missing_tiles = gpd.GeoDataFrame(geometry=[], crs=c.crs)
     else:

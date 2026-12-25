@@ -187,12 +187,16 @@ def design_all(run):
     for c in ("mount", "impacted_protected", "designs_passing", "benefited_units", "cost_per_benefited", "cost", "height_ft", "length_ft", "max_reduction"):
         if c not in design:
             design[c] = np.nan
+    if "road_access" not in hot:
+        hot = hot.assign(road_access="not recorded")
+    acc = hot.groupby(["hotspot", "road_access"]).units.sum().reset_index().sort_values("units").drop_duplicates("hotspot", keep="last")
     sm = hot.groupby("hotspot").agg(ROADWAY=("ROADWAY", "first"), side=("side", "first"), impacted_units=("units", "sum"),
                                     mean_leq=("leq", "mean"), max_leq=("leq", "max"), nearest_m=("dist", "min"),
                                     large_parcels=("large_parcel", "sum")).reset_index()
     for col in ("multi_unit", "high_rise", "mobile_home"):
         sm[f"{col}_share"] = (hot[hot[col]].groupby("hotspot").units.sum().reindex(sm.hotspot).fillna(0).values / sm.impacted_units).round(2)
     sm["impacted_units"] = sm.impacted_units.round().astype(int)
+    sm["road_access"] = sm.hotspot.map(acc.set_index("hotspot").road_access).fillna("not recorded")
     run.design = design.merge(sm, on="hotspot")
 
 
@@ -254,7 +258,8 @@ def summarize(df, impact_dba=66.0):
         "Stable in group top 10 (≥ 80% of draws)": int((df.group_top10_share >= 0.8).sum()),
         "Noisy units in mobile homes": (df.impacted_units * df.mobile_home_share).sum(),
         "Hotspots not assessed: mid- or high-rise": int(df.status.str.startswith("mid- or high-rise").sum()),
-        "Passing walls on the shoulder": int((p["mount"] == "shoulder").sum())})
+        "Passing walls on the shoulder": int((p["mount"] == "shoulder").sum()),
+        "Hotspots on roads without access control": int((df.get("road_access", pd.Series(dtype=str)) == "none").sum())})
 
 
 def summary_table(design, impact_dba=66.0):

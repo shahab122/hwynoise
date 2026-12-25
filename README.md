@@ -10,7 +10,7 @@ Screening of unprotected residential highway noise hotspots, and of the noise wa
 
 For each county, hwynoise:
 
-1. estimates worst-hour traffic noise at every home within 300 m of a limited-access highway (FHWA TNM emission levels, existing walls, rows of homes),
+1. estimates worst-hour traffic noise at every home within 300 m of a high-speed highway (55 mph or more and 30,000 vehicles a day; FHWA TNM emission levels, existing walls, rows of homes), and labels each road with FDOT's access control type,
 2. groups unprotected homes at or above the state's impact level into hotspots (DBSCAN, weighted by housing units),
 3. tests roadside and shoulder walls against the state's feasibility, design-goal and cost criteria,
 4. ranks hotspots with Monte Carlo uncertainty, and
@@ -35,6 +35,7 @@ hwynoise run Orange --area test          # an 8 km square around the busiest hig
 hwynoise run Orange                      # the whole county
 hwynoise run-all Broward Orange Escambia --mh-sensitivity 5 12
 hwynoise run-all all                     # every Florida county (first run downloads parcels for all of them)
+hwynoise run Okaloosa --road-access limited   # leave out roads without access control (e.g. US 98)
 hwynoise export-dashboard hwynoise_data/results dashboard
 hwynoise imagery-check hwynoise_data/results
 hwynoise run Broward --synthetic         # made-up data, no downloads: checks the installation

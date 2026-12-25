@@ -15,6 +15,9 @@ def main(argv=None):
     common.add_argument("--validation", default="builtin", help='CSV of TNM receptors to validate against (default: the set shipped with the package; "none" to skip)')
     common.add_argument("--saved-only", action="store_true", help="use only parcel tiles already downloaded")
     common.add_argument("--mh-units-per-acre", type=float, help="mobile home park density (default 8)")
+    common.add_argument("--road-access", choices=["all", "limited"], default="all",
+                        help='"all": every road at 55 mph and 30,000 vehicles a day or more (default, as in the paper); '
+                             '"limited": leave out roads FDOT records as having no access control (e.g. US 98)')
 
     r = sub.add_parser("run", parents=[common], help="screen one county")
     r.add_argument("county")
@@ -55,6 +58,8 @@ def main(argv=None):
     s = for_state(a.state)
     if a.mh_units_per_acre:
         s = s.with_(mh_units_per_acre=a.mh_units_per_acre)
+    if getattr(a, "road_access", "all") != "all":
+        s = s.with_(road_access=a.road_access)
     from .pipeline import run_county, run_counties
     if a.cmd == "run":
         run = run_county(a.county, a.state, a.area, a.root, s, parcels_saved_only=a.saved_only,
