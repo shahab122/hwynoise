@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, together with the paper."
+title: "hwynoise: screening of unprotected residential highway noise hotspots"
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/shahab122/hwynoise"
+url: "https://shahab122.github.io/hwynoise/"
+authors:
+  - family-names: Alam
+    given-names: Md. Shahabul
+    affiliation: "Department of Civil Engineering and Construction Management, University of West Florida"
+keywords: [traffic noise, noise barriers, FHWA TNM, screening, transportation]

@@ -1,0 +1,66 @@
+{
+ "counties": [
+  {
+   "key": "broward",
+   "name": "Broward",
+   "bbox": [
+    -80.42495,
+    25.95604,
+    -80.11371,
+    26.32999
+   ],
+   "summary": {
+    "hotspots": 145.0,
+    "noisy_units": 6050.0,
+    "passing": 51.0,
+    "protected": 3731.0,
+    "cost_musd": 122.5,
+    "median_cost_per_unit": 41519.0
+   },
+   "n_hotspots": 145,
+   "n_homes_shown": 20608
+  },
+  {
+   "key": "escambia",
+   "name": "Escambia",
+   "bbox": [
+    -87.3922,
+    30.4139,
+    -87.16288,
+    30.5667
+   ],
+   "summary": {
+    "hotspots": 40.0,
+    "noisy_units": 829.0,
+    "passing": 11.0,
+    "protected": 487.0,
+    "cost_musd": 20.1,
+    "median_cost_per_unit": 45499.0
+   },
+   "n_hotspots": 40,
+   "n_homes_shown": 3490
+  },
+  {
+   "key": "orange",
+   "name": "Orange",
+   "bbox": [
+    -81.6589,
+    28.34485,
+    -80.96643,
+    28.77653
+   ],
+   "summary": {
+    "hotspots": 193.0,
+    "noisy_units": 8979.0,
+    "passing": 84.0,
+    "protected": 5326.0,
+    "cost_musd": 124.5,
+    "median_cost_per_unit": 30307.0
+   },
+   "n_hotspots": 193,
+   "n_homes_shown": 18053
+  }
+ ],
+ "home_min_db": 60,
+ "version": "1.0.0"
+}

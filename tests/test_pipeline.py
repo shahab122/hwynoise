@@ -1,0 +1,55 @@
+import json
+
+import numpy as np
+import pandas as pd
+import pytest
+
+import hwynoise
+from hwynoise.export import export
+
+
+@pytest.fixture(scope="module")
+def run(tmp_path_factory):
+    root = tmp_path_factory.mktemp("data")
+    return hwynoise.run_county("Broward", synthetic=True, root=root, verbose=False, web_map=False)
+
+
+def test_synthetic_totals(run):
+    s = run.summary["All hotspots"]
+    assert s["Hotspots"] == "5"
+    assert s["Hotspots passing screening"] == "3"
+    assert s["Noisy housing units (≥ 66 dB(A))"] == "301"
+    assert set(run.design.status.str.split(":").str[0]) <= {"passes screening", "fails"}
+
+
+def test_criteria_are_applied(run):
+    p = run.design[run.design.passes]
+    assert (p.cost_per_benefited <= run.s.criteria.max_cost_per_benefited).all()
+    assert (p.max_reduction >= run.s.criteria.design_goal_db).all()
+
+
+def test_existing_wall_shields(run):
+    h = run.homes
+    assert h.has_barrier.any()
+    assert h[h.has_barrier].leq.median() < h[~h.has_barrier].leq.median()
+
+
+def test_validation_runs(run, tmp_path):
+    h = run.homes.to_crs(4326).sample(40, random_state=1)
+    v = pd.DataFrame(dict(study="synthetic", corridor=np.arange(40) % 4, county="Broward", roadway="86999000",
+                          lon=h.geometry.x.values, lat=h.geometry.y.values, tnm_leq=run.homes.leq.loc[h.index].values,
+                          veh_hr=11200, mt_pct=1.6, ht_pct=2.4, speed_mph=65, walls="existing"))
+    val, scores = hwynoise.validate.validate(run, v, verbose=False)
+    assert len(val) == 40 and "Physics + random forest" in set(scores.model)
+
+
+def test_export_dashboard(run, tmp_path):
+    res = tmp_path / "results"
+    (res / "synthetic_county").mkdir(parents=True)
+    for f in run.out.iterdir():
+        (res / "synthetic_county" / f.name).write_bytes(f.read_bytes())
+    export(res, tmp_path / "site")
+    idx = json.load(open(tmp_path / "site" / "data" / "index.json"))
+    assert idx["counties"][0]["n_hotspots"] == 5
+    hs = json.load(open(tmp_path / "site" / "data" / "synthetic" / "hotspots.geojson"))
+    assert isinstance(hs["features"][0]["properties"]["impacted_units"], (int, float))

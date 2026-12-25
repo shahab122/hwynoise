@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Florida Highway Noise Hotspots</title>
+<meta name="description" content="Screening map of unprotected residential highway noise hotspots in Florida and the noise walls that could pass FDOT criteria.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<script src="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<style>
+:root{--ink:#191919;--mute:#5f6368;--line:#e3e5e8;--bg:#f7f8fa;--panel:#fff;--pass:#257de0;--fail:#f47230;--na:#8a8f98;--wall:#0b2e63;--acc:#257de0}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+#app{display:grid;grid-template-columns:380px 1fr;grid-template-rows:auto 1fr;height:100%}
+header{grid-column:1/3;display:flex;align-items:center;gap:16px;padding:10px 16px;border-bottom:1px solid var(--line);background:var(--panel)}
+header h1{font-size:17px;margin:0;font-weight:650;letter-spacing:-.01em}
+header .sub{color:var(--mute);font-size:12.5px}
+header nav{margin-left:auto;display:flex;gap:14px;font-size:13px}
+header a{color:var(--acc);text-decoration:none}header a:hover{text-decoration:underline}
+#panel{overflow:auto;background:var(--panel);border-right:1px solid var(--line);padding:14px 16px 24px}
+#map{position:relative}
+h2{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin:18px 0 8px;font-weight:600}
+h2:first-child{margin-top:0}
+select,input[type=range]{width:100%}
+select{padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:#fff;font:inherit}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.card{border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+.card .v{font-size:19px;font-weight:650;font-variant-numeric:tabular-nums}
+.card .k{font-size:11.5px;color:var(--mute)}
+.row{display:flex;gap:6px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);border-radius:999px;padding:4px 10px;cursor:pointer;user-select:none;font-size:12.5px;background:#fff;display:flex;align-items:center;gap:6px}
+.chip.on{border-color:var(--ink);background:#f0f2f5}
+.dot{width:10px;height:10px;border-radius:2px;display:inline-block}
+label.cb{display:flex;gap:8px;align-items:center;font-size:13px;margin:4px 0;cursor:pointer}
+.small{font-size:12px;color:var(--mute)}
+#list{border:1px solid var(--line);border-radius:8px;max-height:320px;overflow:auto}
+#list table{width:100%;border-collapse:collapse;font-size:12.5px}
+#list th{position:sticky;top:0;background:#fafbfc;text-align:left;font-weight:600;color:var(--mute);padding:6px 8px;border-bottom:1px solid var(--line);cursor:pointer;white-space:nowrap}
+#list td{padding:5px 8px;border-bottom:1px solid #f0f1f3;font-variant-numeric:tabular-nums;white-space:nowrap}
+#list tr.sel td{background:#eaf2fd}
+#list tbody tr{cursor:pointer}#list tbody tr:hover td{background:#f5f7fa}
+.num{text-align:right}
+#detail{border:1px solid var(--line);border-radius:8px;padding:10px 12px;display:none}
+#detail h3{margin:0 0 4px;font-size:15px}
+#detail dl{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:8px 0 0;font-size:12.5px}
+#detail dt{color:var(--mute)}#detail dd{margin:0;font-variant-numeric:tabular-nums}
+.badge{display:inline-block;border-radius:4px;padding:1px 7px;font-size:11.5px;font-weight:600;color:#fff}
+.ok{color:#0a7a3e}.no{color:#b3261e}
+button{font:inherit;font-size:12.5px;border:1px solid var(--line);background:#fff;border-radius:6px;padding:6px 10px;cursor:pointer}
+button:hover{background:#f3f4f6}
+.legend{position:absolute;right:10px;bottom:28px;background:rgba(255,255,255,.95);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:12px;line-height:1.7;max-width:230px}
+.legend .ln{display:inline-block;width:18px;height:0;border-top:3px solid var(--wall);vertical-align:middle;margin-right:6px}
+.legend .ln.d{border-top-style:dashed;border-top-color:#6b7280}
+.legend .sw{display:inline-block;width:12px;height:12px;border-radius:2px;vertical-align:-1px;margin-right:6px;opacity:.85}
+.basemap{position:absolute;left:10px;top:10px;background:#fff;border:1px solid var(--line);border-radius:8px;display:flex;overflow:hidden;font-size:12.5px}
+.basemap span{padding:5px 10px;cursor:pointer}.basemap span.on{background:var(--ink);color:#fff}
+.note{background:#fff8e6;border:1px solid #f3dfa6;border-radius:8px;padding:8px 10px;font-size:12px;color:#5b4a14}
+.maplibregl-popup-content{font-size:12.5px;padding:8px 10px}
+#loading{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:13px;color:var(--mute);pointer-events:none}
+@media (max-width:820px){#app{grid-template-columns:1fr;grid-template-rows:auto 48vh 1fr}#map{grid-row:2}#panel{grid-row:3;border-right:0;border-top:1px solid var(--line)}header nav{display:none}.legend{display:none}}
+</style>
+</head>
+<body>
+<div id="app">
+<header>
+  <div><h1>Florida Highway Noise Hotspots</h1><div class="sub">Screening of unprotected homes near limited-access highways, and the walls that could pass FDOT criteria</div></div>
+  <nav><a href="#" id="aboutLink">About and method</a><a href="https://github.com/shahab122/hwynoise" target="_blank" rel="noopener">Code and data</a></nav>
+</header>
+<aside id="panel">
+  <h2>County</h2>
+  <select id="county"></select>
+
+  <h2>Selection</h2>
+  <div class="cards" id="cards"></div>
+
+  <h2>Filters</h2>
+  <div class="small" style="margin-bottom:4px">Wall outcome</div>
+  <div class="row" id="fClass">
+    <span class="chip on" data-v="pass"><i class="dot" style="background:var(--pass)"></i>Passes</span>
+    <span class="chip on" data-v="fail"><i class="dot" style="background:var(--fail)"></i>Fails</span>
+    <span class="chip on" data-v="not assessed"><i class="dot" style="background:var(--na)"></i>Not assessed</span>
+  </div>
+  <div class="small" style="margin:10px 0 4px">Building type</div>
+  <div class="row" id="fGroup">
+    <span class="chip on" data-v="Ground-level homes">Ground-level homes</span>
+    <span class="chip on" data-v="Multi-unit buildings">Multi-unit buildings</span>
+  </div>
+  <label class="cb" style="margin-top:10px"><input type="checkbox" id="fFdot"> Only hotspots facing an FDOT-recommended wall</label>
+  <div class="small" style="margin-top:8px">At least <b id="minUnitsV">0</b> noisy housing units</div>
+  <input type="range" id="minUnits" min="0" max="200" step="5" value="0">
+
+  <h2>Layers</h2>
+  <label class="cb"><input type="checkbox" id="lHot" checked> Hotspots</label>
+  <label class="cb"><input type="checkbox" id="lWall" checked> Best candidate wall per hotspot</label>
+  <label class="cb"><input type="checkbox" id="lHome"> Homes at 60 dB(A) or more (zoom in)</label>
+
+  <h2>Hotspots <span id="nList" class="small"></span></h2>
+  <div id="list"><table><thead><tr>
+    <th data-k="rank">Rank</th><th data-k="countyName">County</th><th data-k="impacted_units" class="num">Units</th><th data-k="mean_leq" class="num">dB(A)</th><th data-k="cost_per_benefited" class="num">$/unit</th><th data-k="class">Wall</th>
+  </tr></thead><tbody></tbody></table></div>
+  <div class="row" style="margin-top:8px"><button id="dlCsv">Download CSV</button><button id="dlGeo">Download GeoJSON</button></div>
+
+  <h2>Selected hotspot</h2>
+  <div id="detail"></div>
+  <div id="detailEmpty" class="small">Click a hotspot on the map or in the list.</div>
+
+  <h2>Read this first</h2>
+  <div class="note">This is a <b>screening model</b>, not FHWA TNM. A hotspot means unprotected homes that warrant detailed study, not homes confirmed to exceed a criterion or sites that will get a wall. Levels are estimated worst-hour L<sub>Aeq,1h</sub> at ground level. FDOT has no retrofit (Type II) wall program.</div>
+</aside>
+<main id="map"><div id="loading">Loading…</div>
+  <div class="basemap" id="basemap"><span data-v="map" class="on">Map</span><span data-v="sat">Satellite</span></div>
+  <div class="legend">
+    <div><span class="sw" style="background:var(--pass)"></span>Hotspot: wall passes FDOT screening</div>
+    <div><span class="sw" style="background:var(--fail)"></span>Hotspot: wall fails (cost, noise reduction or design goal)</div>
+    <div><span class="sw" style="background:var(--na)"></span>Hotspot: not assessed (mid- or high-rise, no room)</div>
+    <div><span class="ln"></span>Candidate wall, passes</div>
+    <div><span class="ln d"></span>Candidate wall, fails</div>
+    <div id="homeLegend" style="display:none;margin-top:4px">Homes, worst-hour dB(A):<br>
+      <span class="sw" style="background:#e9d8fd"></span>60–63 <span class="sw" style="background:#b993f0"></span>63–66<br>
+      <span class="sw" style="background:#8a55dd"></span>66–70 <span class="sw" style="background:#5a2bb0"></span>70–75 <span class="sw" style="background:#2e135f"></span>75+</div>
+  </div>
+</main>
+</div>
+
+<dialog id="about" style="max-width:640px;border:1px solid var(--line);border-radius:10px;padding:18px 20px">
+  <h3 style="margin-top:0">About and method</h3>
+  <p>For each county, the screening estimates worst-hour traffic noise at every home within 300 m of a limited-access highway (posted speed 55 mph or more, AADT 30,000 or more), using FHWA Traffic Noise Model reference emission levels, FDOT traffic counts, the statewide parcel file, existing walls and shielding by rows of homes.</p>
+  <p>Unprotected housing units at or above 66 dB(A) are grouped into hotspots. For each hotspot, roadside walls of 10–22 ft and shoulder walls are tested against FDOT criteria (PD&amp;E Manual Part 2, Chapter 18, 2024): at least 5 dB reduction at two or more impacted receptors, the 7 dB design goal, and $64,000 per benefited receptor at $40 per square foot. Ranks come from 500 Monte Carlo draws of model and traffic uncertainty.</p>
+  <p>Validated against 863 TNM receptors from three published noise studies: RMSE 4.0 dB(A) in Broward (bias +1.7) and 4.9 dB(A) on SR 429 in Orange County (bias +4.2, largest near the road). The model tends to flag homes rather than miss them.</p>
+  <p class="small">Data: FDOT traffic and roadway characteristics, Florida Department of Revenue parcels, FDOT noise barrier inventory (FGDL). Basemaps © OpenStreetMap contributors, © CARTO, Esri World Imagery.</p>
+  <button onclick="document.getElementById('about').close()">Close</button>
+</dialog>
+
+<script>
+const BASE = {
+  map: {tiles:["https://a.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png","https://b.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png"], attribution:"© OpenStreetMap contributors © CARTO"},
+  sat: {tiles:["https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}"], attribution:"Esri, Maxar, Earthstar Geographics"}
+};
+const C = {pass:"#257de0", fail:"#f47230", "not assessed":"#8a8f98"};
+const fmt = (v,d=0)=> v==null||isNaN(v) ? "–" : Number(v).toLocaleString("en-US",{maximumFractionDigits:d,minimumFractionDigits:d});
+const money = v => v==null||!isFinite(v) ? "–" : "$"+fmt(v);
+const S = {index:null, data:{}, county:"all", cls:new Set(["pass","fail","not assessed"]), grp:new Set(["Ground-level homes","Multi-unit buildings"]), fdot:false, minUnits:0, sortK:"rank", sortDir:1, sel:null, rows:[]};
+
+const map = new maplibregl.Map({container:"map", style:{version:8,
+  sources:{base:{type:"raster", tiles:BASE.map.tiles, tileSize:256, attribution:BASE.map.attribution, maxzoom:19}},
+  layers:[{id:"base", type:"raster", source:"base"}]}, center:[-82.4,28.2], zoom:5.6, attributionControl:{compact:true}});
+map.addControl(new maplibregl.NavigationControl({showCompass:false}), "top-right");
+map.addControl(new maplibregl.ScaleControl({unit:"imperial"}), "bottom-left");
+
+function setBase(v){
+  map.removeLayer("base"); map.removeSource("base");
+  map.addSource("base",{type:"raster", tiles:BASE[v].tiles, tileSize:256, attribution:BASE[v].attribution, maxzoom:19});
+  map.addLayer({id:"base", type:"raster", source:"base"}, map.getLayer("homes") ? "homes" : "hot-fill");
+}
+document.querySelectorAll("#basemap span").forEach(s=>s.onclick=()=>{document.querySelectorAll("#basemap span").forEach(x=>x.classList.toggle("on",x===s)); setBase(s.dataset.v);});
+
+async function loadCounty(c){
+  if (S.data[c.key]) return S.data[c.key];
+  const [h,w,m] = await Promise.all(["hotspots","walls","homes"].map(f=>fetch(`data/${c.key}/${f}.geojson`).then(r=>r.json())));
+  h.features.forEach(f=>{f.properties.county=c.key; f.properties.countyName=c.name; f.properties.uid=c.key+":"+f.properties.hotspot; f.id=undefined;});
+  w.features.forEach(f=>{f.properties.uid=c.key+":"+f.properties.hotspot;});
+  m.features.forEach(f=>{f.properties.uid=c.key+":"+f.properties.hotspot;});
+  return (S.data[c.key] = {h,w,m});
+}
+const fc = feats => ({type:"FeatureCollection", features:feats});
+
+function keep(p){
+  return S.cls.has(p.class) && S.grp.has(p.group) && (!S.fdot || p.fdot_recommended) && (p.impacted_units||0) >= S.minUnits;
+}
+function selectedCounties(){ return S.county==="all" ? S.index.counties : S.index.counties.filter(c=>c.key===S.county); }
+
+function refresh(){
+  const cs = selectedCounties().filter(c=>S.data[c.key]);
+  const H=[],W=[],M=[];
+  cs.forEach(c=>{const d=S.data[c.key]; H.push(...d.h.features); W.push(...d.w.features); M.push(...d.m.features);});
+  const Hk = H.filter(f=>keep(f.properties)); const ids = new Set(Hk.map(f=>f.properties.uid));
+  map.getSource("hot").setData(fc(Hk));
+  map.getSource("walls").setData(fc(W.filter(f=>ids.has(f.properties.uid))));
+  map.getSource("homes").setData(fc(M));
+  S.rows = Hk.map(f=>f.properties);
+  cards(H.map(f=>f.properties), S.rows);
+  table();
+}
+
+function cards(all, rows){
+  const sum=(a,k)=>a.reduce((s,p)=>s+(+p[k]||0),0);
+  const pass=rows.filter(p=>p.class==="pass");
+  const items=[
+    ["Hotspots shown", fmt(rows.length), `of ${fmt(all.length)}`],
+    ["Noisy housing units", fmt(sum(rows,"impacted_units")), "at or above 66 dB(A)"],
+    ["Walls passing FDOT screening", fmt(pass.length), ""],
+    ["Units protected by them", fmt(sum(pass,"impacted_protected")), "reduced by 5 dB or more"],
+    ["Cost of passing walls", "$"+fmt(sum(pass,"cost")/1e6,1)+"M", "FDOT unit costs"],
+    ["Median cost per benefited unit", money(median(pass.map(p=>p.cost_per_benefited))), "passing walls; limit $64,000"],
+  ];
+  document.getElementById("cards").innerHTML = items.map(([k,v,s])=>`<div class="card"><div class="v">${v}</div><div class="k">${k}${s?`<br>${s}`:""}</div></div>`).join("");
+}
+function median(a){a=a.filter(x=>x!=null&&isFinite(x)).sort((x,y)=>x-y); if(!a.length) return null; const m=a.length>>1; return a.length%2?a[m]:(a[m-1]+a[m])/2;}
+
+function table(){
+  const k=S.sortK, d=S.sortDir;
+  const rows=[...S.rows].sort((a,b)=>{const x=a[k],y=b[k]; if(x==null) return 1; if(y==null) return -1; return (x>y?1:x<y?-1:0)*d;});
+  document.getElementById("nList").textContent = `(${rows.length})`;
+  const tb=document.querySelector("#list tbody"); tb.innerHTML="";
+  rows.slice(0,400).forEach(p=>{
+    const tr=document.createElement("tr"); if(p.uid===S.sel) tr.className="sel";
+    tr.innerHTML=`<td>${p.rank}</td><td>${p.countyName}</td><td class="num">${fmt(p.impacted_units)}</td><td class="num">${fmt(p.mean_leq,1)}</td><td class="num">${p.class==="pass"?fmt(p.cost_per_benefited):"–"}</td><td><span class="dot" style="background:${C[p.class]}"></span> ${p.class==="pass"?"passes":p.class==="fail"?"fails":"n/a"}</td>`;
+    tr.onclick=()=>select(p.uid,true); tb.appendChild(tr);
+  });
+}
+document.querySelectorAll("#list th").forEach(th=>th.onclick=()=>{const k=th.dataset.k; S.sortDir = S.sortK===k ? -S.sortDir : (["impacted_units","mean_leq"].includes(k)?-1:1); S.sortK=k; table();});
+
+function bboxOf(g){let b=[180,90,-180,-90]; const walk=c=>{if(typeof c[0]==="number"){b[0]=Math.min(b[0],c[0]);b[1]=Math.min(b[1],c[1]);b[2]=Math.max(b[2],c[0]);b[3]=Math.max(b[3],c[1]);} else c.forEach(walk);}; walk(g.coordinates); return b;}
+
+function select(uid, fly){
+  S.sel=uid; map.setFilter("hot-sel",["==",["get","uid"],uid||""]);
+  const f = Object.values(S.data).flatMap(d=>d.h.features).find(f=>f.properties.uid===uid);
+  const box=document.getElementById("detail"), empty=document.getElementById("detailEmpty");
+  if(!f){box.style.display="none"; empty.style.display="block"; table(); return;}
+  const p=f.properties; box.style.display="block"; empty.style.display="none";
+  const ck=v=>v===true?'<span class="ok">✓</span>':v===false?'<span class="no">✗</span>':"–";
+  const wall = p.class==="not assessed" ? `<dt>Wall</dt><dd>${p.status}</dd>` :
+    `<dt>Best wall</dt><dd>${p.mount||"–"}, ${fmt(p.height_ft)} ft high, ${fmt((p.length_ft||0)/5280,2)} mi long</dd>
+     <dt>Max. reduction</dt><dd>${fmt(p.max_reduction,1)} dB</dd>
+     <dt>Protected / benefited</dt><dd>${fmt(p.impacted_protected)} / ${fmt(p.benefited_units)} units</dd>
+     <dt>Cost</dt><dd>${money(p.cost)} (${money(p.cost_per_benefited)} per benefited unit)</dd>
+     <dt>FDOT checks</dt><dd>${ck(p.ok_noise)} 5 dB at 2+ &nbsp; ${ck(p.ok_goal)} 7 dB goal &nbsp; ${ck(p.ok_cost)} $64,000 limit</dd>`;
+  box.innerHTML = `<h3>${p.countyName} hotspot ${p.hotspot}</h3>
+    <span class="badge" style="background:${C[p.class]}">${p.status}</span>
+    <dl>
+     <dt>Overall rank</dt><dd>${p.rank}</dd>
+     <dt>Group</dt><dd>${p.group}, rank ${p.group_rank} (top 10 in ${fmt(100*(p.group_top10_share||0))}% of draws)</dd>
+     <dt>Highway</dt><dd>FDOT roadway ${p.ROADWAY}, ${p.side==="L"?"left":"right"} side</dd>
+     <dt>Noisy units</dt><dd>${fmt(p.impacted_units)} (90% range ${fmt(p.units_p05)}–${fmt(p.units_p95)})</dd>
+     <dt>Level</dt><dd>mean ${fmt(p.mean_leq,1)}, max ${fmt(p.max_leq,1)} dB(A)</dd>
+     <dt>Nearest home</dt><dd>${fmt(p.nearest_m)} m from centerline</dd>
+     <dt>Building mix</dt><dd>${fmt(100*(p.multi_unit_share||0))}% multi-unit, ${fmt(100*(p.mobile_home_share||0))}% mobile homes</dd>
+     ${wall}
+     <dt>FDOT-recommended wall</dt><dd>${p.fdot_recommended?"faces one":"none"}</dd>
+    </dl>`;
+  if(fly){const g=f.geometry; map.fitBounds(bboxOf(g),{padding:80,maxZoom:16,duration:800});}
+  table();
+}
+
+async function setCounty(key){
+  S.county=key; document.getElementById("loading").style.display="flex";
+  const cs=selectedCounties(); await Promise.all(cs.map(loadCounty));
+  document.getElementById("loading").style.display="none";
+  refresh();
+  const b=cs.reduce((a,c)=>[Math.min(a[0],c.bbox[0]),Math.min(a[1],c.bbox[1]),Math.max(a[2],c.bbox[2]),Math.max(a[3],c.bbox[3])],[180,90,-180,-90]);
+  map.fitBounds(b,{padding:40,duration:600});
+}
+
+function chips(id,set){document.querySelectorAll(`#${id} .chip`).forEach(ch=>ch.onclick=()=>{const v=ch.dataset.v; set.has(v)?set.delete(v):set.add(v); ch.classList.toggle("on",set.has(v)); refresh();});}
+chips("fClass",S.cls); chips("fGroup",S.grp);
+document.getElementById("fFdot").onchange=e=>{S.fdot=e.target.checked; refresh();};
+document.getElementById("minUnits").oninput=e=>{S.minUnits=+e.target.value; document.getElementById("minUnitsV").textContent=e.target.value; refresh();};
+const vis=(ids,on)=>ids.forEach(i=>map.setLayoutProperty(i,"visibility",on?"visible":"none"));
+document.getElementById("lHot").onchange=e=>vis(["hot-fill","hot-line","hot-sel"],e.target.checked);
+document.getElementById("lWall").onchange=e=>vis(["wall-pass","wall-fail"],e.target.checked);
+document.getElementById("lHome").onchange=e=>{vis(["homes"],e.target.checked); document.getElementById("homeLegend").style.display=e.target.checked?"block":"none";};
+document.getElementById("aboutLink").onclick=e=>{e.preventDefault(); document.getElementById("about").showModal();};
+
+const COLS=["countyName","hotspot","rank","group","group_rank","group_top10_share","status","ROADWAY","side","impacted_units","units_p05","units_p95","mean_leq","max_leq","nearest_m","multi_unit_share","mobile_home_share","mount","height_ft","length_ft","max_reduction","impacted_protected","benefited_units","cost","cost_per_benefited","fdot_recommended"];
+function download(name, text, type){const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob([text],{type})); a.download=name; a.click(); setTimeout(()=>URL.revokeObjectURL(a.href),1000);}
+document.getElementById("dlCsv").onclick=()=>{
+  const esc=v=>v==null?"":/[",\n]/.test(String(v))?`"${String(v).replace(/"/g,'""')}"`:v;
+  download("noise_hotspots.csv",[COLS.join(","),...S.rows.map(p=>COLS.map(k=>esc(p[k])).join(","))].join("\n"),"text/csv");};
+document.getElementById("dlGeo").onclick=()=>{const ids=new Set(S.rows.map(p=>p.uid));
+  download("noise_hotspots.geojson",JSON.stringify(fc(Object.values(S.data).flatMap(d=>d.h.features).filter(f=>ids.has(f.properties.uid)))),"application/geo+json");};
+
+map.on("load", async ()=>{
+  map.addSource("hot",{type:"geojson",data:fc([])});
+  map.addSource("walls",{type:"geojson",data:fc([])});
+  map.addSource("homes",{type:"geojson",data:fc([])});
+  map.addLayer({id:"homes",type:"circle",source:"homes",minzoom:12,layout:{visibility:"none"},paint:{
+    "circle-radius":["interpolate",["linear"],["zoom"],12,1.6,16,4.5],
+    "circle-color":["step",["get","leq"],"#e9d8fd",63,"#b993f0",66,"#8a55dd",70,"#5a2bb0",75,"#2e135f"],
+    "circle-stroke-color":"#fff","circle-stroke-width":["interpolate",["linear"],["zoom"],13,0,16,0.8]}});
+  map.addLayer({id:"hot-fill",type:"fill",source:"hot",paint:{"fill-color":["match",["get","class"],"pass",C.pass,"fail",C.fail,C["not assessed"]],"fill-opacity":["interpolate",["linear"],["zoom"],8,0.75,14,0.35]}});
+  map.addLayer({id:"hot-line",type:"line",source:"hot",paint:{"line-color":["match",["get","class"],"pass",C.pass,"fail",C.fail,C["not assessed"]],"line-width":["interpolate",["linear"],["zoom"],8,1.2,14,2]}});
+  map.addLayer({id:"hot-sel",type:"line",source:"hot",filter:["==",["get","uid"],""],paint:{"line-color":"#111","line-width":3.5}});
+  map.addLayer({id:"wall-fail",type:"line",source:"walls",filter:["!",["get","passes"]],paint:{"line-color":"#6b7280","line-width":["interpolate",["linear"],["zoom"],10,1.5,16,3.5],"line-dasharray":[2,1.5]}});
+  map.addLayer({id:"wall-pass",type:"line",source:"walls",filter:["get","passes"],paint:{"line-color":"#0b2e63","line-width":["interpolate",["linear"],["zoom"],10,2,16,5]}});
+
+  const pop=new maplibregl.Popup({closeButton:false,closeOnClick:false,offset:8});
+  map.on("mousemove","hot-fill",e=>{map.getCanvas().style.cursor="pointer"; const p=e.features[0].properties;
+    pop.setLngLat(e.lngLat).setHTML(`<b>${p.countyName} hotspot ${p.hotspot}</b> · rank ${p.rank}<br>${fmt(p.impacted_units)} noisy units, mean ${fmt(p.mean_leq,1)} dB(A)<br>${p.status}`).addTo(map);});
+  map.on("mouseleave","hot-fill",()=>{map.getCanvas().style.cursor=""; pop.remove();});
+  map.on("click","hot-fill",e=>select(e.features[0].properties.uid,false));
+  map.on("mousemove","homes",e=>{const p=e.features[0].properties; map.getCanvas().style.cursor="pointer";
+    pop.setLngLat(e.lngLat).setHTML(`${fmt(p.leq,1)} dB(A) worst hour · ${fmt(p.units)} unit${p.units==1?"":"s"}${p.has_barrier?" · behind a wall":""}`).addTo(map);});
+  map.on("mouseleave","homes",()=>{map.getCanvas().style.cursor=""; pop.remove();});
+
+  S.index = await fetch("data/index.json").then(r=>r.json());
+  const sel=document.getElementById("county");
+  sel.innerHTML = `<option value="all">All counties run (${S.index.counties.length})</option>` + S.index.counties.map(c=>`<option value="${c.key}">${c.name}</option>`).join("");
+  sel.onchange=()=>{select(null); setCounty(sel.value);};
+  const q=new URLSearchParams(location.search).get("county");
+  if(q && S.index.counties.some(c=>c.key===q)){sel.value=q;}
+  await setCounty(sel.value);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,864 @@
+study,corridor,county,roadway,receptor,units,lon,lat,tnm_leq,veh_hr,mt_pct,ht_pct,speed_mph,walls,segment,match
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-001,1,-80.215518,26.094539,66.9,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-002,1,-80.215818,26.094608,68.2,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-003,1,-80.216082,26.095033,68.9,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-004,1,-80.216348,26.095052,71.5,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-005,3,-80.215496,26.095093,65.5,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-006,2,-80.215871,26.095136,67.5,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-007,1,-80.216379,26.095534,71.8,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-008,3,-80.216311,26.095799,72.1,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-009,2,-80.214889,26.095961,61.3,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-010,4,-80.216128,26.096286,68.8,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-011,2,-80.214572,26.096429,55.5,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-012,2,-80.216438,26.096183,73.0,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-013,1,-80.216533,26.096471,71.9,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-014,3,-80.214527,26.096739,56.8,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-015,6,-80.215443,26.096798,65.2,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-016,3,-80.216497,26.096884,73.8,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-018,5,-80.215278,26.097322,60.9,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-019,4,-80.215818,26.097441,67.3,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-020,1,-80.216634,26.097402,73.8,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-021,3,-80.215011,26.097683,58.0,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-022,4,-80.215572,26.097912,62.4,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-023,3,-80.215962,26.097953,70.1,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-024,4,-80.21485,26.09808,58.8,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-025,3,-80.216384,26.098304,71.3,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-026,7,-80.2158,26.098718,63.8,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-027,1,-80.216518,26.098738,71.1,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-028,7,-80.214924,26.098772,58.5,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-029,4,-80.214887,26.099344,56.8,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-030,1,-80.216355,26.099431,68.4,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-031,3,-80.215802,26.099448,63.3,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-032,7,-80.215652,26.099813,59.7,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-033,1,-80.216677,26.09982,71.6,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-034,2,-80.21627,26.099832,66.6,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-035,1,-80.216629,26.100031,70.7,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-036,5,-80.215818,26.100331,60.3,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-037,5,-80.215425,26.100525,57.9,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-038,5,-80.216455,26.10056,69.5,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-039,1,-80.217089,26.100609,71.9,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-040,5,-80.215712,26.100896,61.3,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-041,5,-80.215218,26.101191,56.7,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-042,1,-80.217079,26.101013,71.6,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-044,5,-80.216262,26.101481,66.8,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-045,2,-80.217145,26.101363,72.1,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-046,6,-80.215243,26.101795,56.5,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-047,3,-80.217218,26.101994,72.7,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-048,5,-80.216926,26.102487,70.6,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-049,4,-80.215379,26.102488,57.8,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-050,7,-80.215931,26.102506,64.4,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-051,5,-80.217222,26.102929,76.2,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-052,3,-80.216756,26.103223,68.1,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-053,3,-80.215615,26.103329,62.3,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-054,2,-80.216514,26.103342,67.3,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-056,2,-80.217,26.103958,67.7,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-057,3,-80.215411,26.104018,61.3,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-058,1,-80.215419,26.104195,61.1,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-059,4,-80.216551,26.104149,68.0,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-060,7,-80.217189,26.104203,74.9,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-061,4,-80.216265,26.104723,64.8,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-062,5,-80.216365,26.105133,62.7,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-063,1,-80.217304,26.104839,71.2,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-064,1,-80.215886,26.105454,61.5,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-065,1,-80.217224,26.105286,70.9,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-067,1,-80.217256,26.10548,70.6,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-068,4,-80.217049,26.105738,67.6,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB01,Broward,86470000,RNB01-069,3,-80.216142,26.105753,63.4,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-002,3,-80.175351,26.231986,69.6,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-003,3,-80.174673,26.232147,64.1,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-004,4,-80.175027,26.232299,68.7,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-005,2,-80.175544,26.232396,73.5,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-007A,6,-80.174696,26.232546,67.8,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-008,2,-80.175373,26.2326,73.4,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-009A,6,-80.1744,26.232876,66.1,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-010A,6,-80.173346,26.232885,59.9,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-011A,6,-80.17307,26.232852,58.3,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-012,2,-80.174858,26.233161,73.1,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-013A,10,-80.17395,26.233357,61.0,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-014A,6,-80.172828,26.233485,57.9,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-015A,8,-80.172489,26.2335,55.8,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-016A,8,-80.173573,26.233782,56.4,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-017,13,-80.174514,26.233811,73.5,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-018,3,-80.174099,26.233824,60.1,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-019,3,-80.173902,26.234148,60.8,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-020A,12,-80.173229,26.23419,56.3,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-022A,5,-80.173036,26.23384,56.0,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-023,2,-80.173758,26.234324,62.3,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-024,1,-80.174295,26.233989,75.9,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-026,1,-80.174167,26.23424,75.9,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-027A,10,-80.171869,26.23442,57.2,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-029A,5,-80.172939,26.23435,56.1,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-030,2,-80.173971,26.234685,75.2,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-031A,4,-80.172765,26.234786,56.1,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-032A,10,-80.171613,26.234905,56.2,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-033,13,-80.173197,26.234933,60.3,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-035A,4,-80.172515,26.235158,58.2,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-036A,6,-80.172361,26.235012,59.0,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-037,3,-80.170854,26.235285,54.3,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-038,2,-80.172807,26.235444,60.4,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-039,19,-80.173287,26.235471,75.2,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-040A,12,-80.171622,26.235464,57.2,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-041A,6,-80.172254,26.23561,62.4,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-043,7,-80.171562,26.236056,62.5,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-044,6,-80.170667,26.236051,58.2,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-045,1,-80.171932,26.23608,63.0,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-046A,8,-80.170194,26.236097,56.6,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-047,1,-80.172737,26.23607,75.5,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-047,1,-80.172737,26.23607,75.4,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-048,1,-80.171451,26.236438,60.5,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-049,3,-80.171141,26.236439,58.6,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-050,9,-80.16992,26.23646,53.7,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-052,1,-80.171727,26.236442,67.0,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-053,8,-80.1723,26.236466,75.7,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-054,3,-80.171631,26.236833,69.6,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-055,12,-80.171282,26.236833,64.6,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-057,1,-80.172091,26.236895,75.3,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-058,13,-80.170201,26.236811,59.6,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-059,12,-80.170021,26.237075,59.7,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-060,5,-80.171638,26.237382,74.2,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-061,16,-80.171024,26.237336,67.6,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-062,16,-80.169097,26.237548,57.3,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-064,13,-80.170728,26.237588,65.5,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-065,5,-80.171288,26.237665,75.1,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-067,16,-80.169455,26.238029,60.3,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-068,8,-80.170597,26.238305,70.0,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-069,12,-80.169299,26.238448,65.1,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-070,8,-80.16881,26.238459,59.8,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-071,6,-80.170597,26.238305,75.6,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-072,10,-80.169258,26.238736,66.8,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-073,11,-80.17011,26.238829,70.1,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-075,6,-80.170349,26.238734,74.9,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-076,16,-80.168316,26.239241,59.6,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-077,12,-80.168992,26.239339,67.6,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-079,1,-80.169882,26.239186,73.2,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-080,1,-80.169572,26.23943,75.1,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-081,6,-80.169462,26.239761,71.7,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-082,5,-80.168857,26.239773,68.1,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK NB11,Broward,86470000,RNB11-083,5,-80.167593,26.239799,62.8,13640,1.76,3.23,65,none,Coconut Creek Pkwy to Atlantic Blvd,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB01,Broward,86470000,RSB01-001,1,-80.219368,26.092757,65.4,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB01,Broward,86470000,RSB01-002,2,-80.219353,26.093155,65.9,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB01,Broward,86470000,RSB01-004,3,-80.219306,26.094266,66.9,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB01,Broward,86470000,RSB01-006,1,-80.219295,26.094624,66.4,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB01,Broward,86470000,RSB01-007,3,-80.218907,26.094908,68.5,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB01,Broward,86470000,RSB01-008,2,-80.219429,26.095153,55.7,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB01,Broward,86470000,RSB01-009,3,-80.219741,26.095473,54.7,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB01,Broward,86470000,RSB01-010,1,-80.218855,26.095813,68.3,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB01,Broward,86470000,RSB01-011,2,-80.21945,26.095946,54.7,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB01,Broward,86470000,RSB01-012,1,-80.219054,26.096169,66.8,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB01,Broward,86470000,RSB01-013,2,-80.219874,26.096245,57.7,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB01,Broward,86470000,RSB01-014,3,-80.219641,26.096323,60.7,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB01,Broward,86470000,RSB01-015,1,-80.218668,26.096404,69.0,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB01,Broward,86470000,RSB01-016,1,-80.218517,26.096562,69.9,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB01,Broward,86470000,RSB01-017,4,-80.218327,26.097347,72.0,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB01,Broward,86470000,RSB01-018,4,-80.220071,26.097646,54.8,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB01,Broward,86470000,RSB01-019,6,-80.219225,26.097643,59.5,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB01,Broward,86470000,RSB01-020,7,-80.218988,26.097821,59.1,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB01,Broward,86470000,RSB01-021,1,-80.218143,26.097925,70.6,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB01,Broward,86470000,RSB01-022,1,-80.217986,26.098145,72.3,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB01,Broward,86470000,RSB01-023,3,-80.220193,26.098306,56.5,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB01,Broward,86470000,RSB01-024,1,-80.21805,26.098453,72.5,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB01,Broward,86470000,RSB01-025,3,-80.218931,26.098503,59.2,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB01,Broward,86470000,RSB01-026,3,-80.218129,26.098927,73.7,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB01,Broward,86470000,RSB01-027,2,-80.219299,26.099126,57.2,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB01,Broward,86470000,RSB01-028,2,-80.21869,26.099312,65.6,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB01,Broward,86470000,RSB01-029,3,-80.219194,26.099369,58.8,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB01,Broward,86470000,RSB01-030,1,-80.218518,26.099462,68.4,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB01,Broward,86470000,RSB01-031,1,-80.218242,26.099774,72.6,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB01,Broward,86470000,RSB01-032,1,-80.218291,26.1,72.6,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB01,Broward,86470000,RSB01-033,5,-80.219221,26.100057,59.1,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB01,Broward,86470000,RSB01-034,5,-80.220214,26.100487,56.1,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB01,Broward,86470000,RSB01-035,4,-80.218359,26.100593,75.0,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB01,Broward,86470000,RSB01-036,7,-80.220029,26.100618,56.9,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB01,Broward,86470000,RSB01-037,5,-80.219138,26.100786,59.7,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB01,Broward,86470000,RSB01-038,1,-80.218433,26.101245,72.5,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB01,Broward,86470000,RSB01-039,3,-80.219774,26.101517,62.2,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB01,Broward,86470000,RSB01-040,1,-80.21872,26.101563,69.7,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-001,2,-80.220998,26.106241,65.4,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-002,2,-80.219919,26.106426,62.5,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-003,1,-80.218725,26.106464,73.3,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-004,3,-80.220588,26.106659,60.5,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-005,1,-80.218721,26.106679,73.5,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-006,8,-80.219281,26.106735,62.8,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-007,7,-80.220942,26.107028,56.0,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-008,2,-80.219034,26.107061,69.6,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-009,2,-80.218824,26.107348,73.2,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-010,7,-80.219683,26.107659,63.9,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-011,7,-80.220415,26.107822,58.2,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-012,2,-80.218797,26.10791,72.7,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-013,1,-80.219013,26.108409,70.0,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-014,7,-80.219511,26.108457,67.1,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-015,7,-80.221027,26.108592,56.8,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-016,1,-80.218993,26.108689,70.6,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-017,1,-80.218828,26.108976,72.4,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-018,7,-80.220786,26.109218,52.9,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-019,7,-80.219932,26.10944,56.8,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-020,3,-80.218827,26.109472,73.3,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-021,7,-80.219412,26.11002,67.5,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-022,1,-80.219114,26.110065,69.7,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-023,7,-80.220339,26.110189,57.8,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-024,1,-80.218921,26.11038,72.1,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-025,1,-80.21895,26.110743,72.1,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-026,7,-80.22085,26.110768,55.2,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-027,1,-80.219276,26.110679,67.3,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-028,1,-80.219284,26.110972,67.7,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-029,7,-80.219869,26.111099,57.8,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-030,1,-80.218956,26.11114,72.2,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-031,1,-80.218918,26.111489,73.1,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-032,8,-80.21961,26.111615,67.5,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-033,8,-80.22068,26.111733,60.4,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-034,1,-80.218955,26.111942,72.9,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-035,1,-80.219005,26.112375,72.6,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-036,8,-80.219624,26.112427,69.4,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-037,8,-80.220944,26.112419,60.7,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-038,1,-80.219107,26.112539,72.4,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-039,1,-80.218977,26.113024,73.2,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-040,7,-80.220055,26.113054,67.0,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-042,8,-80.220863,26.113495,61.9,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-045,6,-80.220535,26.114178,59.0,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-046,1,-80.219251,26.114006,71.2,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-047,6,-80.21951,26.114282,69.9,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-048,1,-80.21933,26.114362,69.6,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-049,9,-80.221139,26.114668,58.2,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-050,2,-80.219284,26.114893,72.0,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-051,5,-80.220092,26.115009,61.6,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-052,2,-80.219531,26.115133,67.6,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-053,5,-80.22061,26.115189,58.3,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-054,1,-80.219313,26.115699,71.2,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-055,6,-80.220128,26.115801,62.4,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-056,6,-80.220554,26.116054,59.7,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-057,1,-80.21931,26.116162,70.8,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-058,7,-80.221073,26.116695,60.2,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-059,1,-80.219175,26.116554,72.2,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-060,6,-80.220015,26.116801,64.1,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-061,1,-80.219224,26.116842,70.7,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-062,1,-80.219175,26.117178,71.2,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-063,12,-80.220601,26.118054,61.2,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-064,7,-80.219067,26.118158,73.3,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-065,12,-80.219687,26.118797,69.4,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-066,10,-80.220552,26.119233,61.5,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-067,1,-80.218863,26.119436,70.4,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-068,10,-80.220891,26.119249,59.3,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-069,1,-80.218868,26.119713,69.4,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-070,10,-80.219546,26.120117,66.6,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-071,2,-80.219464,26.120632,70.2,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB02,Broward,86470000,RSB02-072,4,-80.220187,26.12066,70.1,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-001,1,-80.22011,26.121179,67.8,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-002,2,-80.220774,26.121341,61.9,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-003,1,-80.218904,26.122474,66.6,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-005,3,-80.220601,26.123068,60.0,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-006,2,-80.219092,26.123124,66.3,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-007,1,-80.219401,26.123097,65.5,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-008,2,-80.219113,26.12365,67.8,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-009,4,-80.220014,26.124225,60.1,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-010,2,-80.219199,26.124463,68.3,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-011,5,-80.219391,26.125318,68.5,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-012,10,-80.22015,26.126176,64.1,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-013,3,-80.218976,26.127651,71.7,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-014,1,-80.220318,26.12772,60.4,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-015,3,-80.219132,26.128428,69.2,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-016,3,-80.220364,26.128504,61.3,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-017,1,-80.218611,26.128584,72.9,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-018,1,-80.218566,26.129013,73.7,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-019,4,-80.219479,26.129124,65.1,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-020,8,-80.220184,26.129778,60.0,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-021,6,-80.218665,26.129867,78.0,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-022,6,-80.219249,26.129882,71.3,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-023,1,-80.218899,26.130749,71.0,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-024,8,-80.220989,26.130764,61.6,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-025,4,-80.219225,26.13081,69.9,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-026,12,-80.220411,26.130971,65.8,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-027,2,-80.219518,26.130973,65.4,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-028,1,-80.218955,26.131039,70.9,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-029,1,-80.218936,26.131572,72.1,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-030,4,-80.219573,26.131843,67.7,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-031,3,-80.219045,26.132135,73.8,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-032,4,-80.220274,26.13225,61.6,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-033,2,-80.219265,26.132594,71.9,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-034,4,-80.220146,26.132777,67.5,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-035,4,-80.220826,26.132919,62.1,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-036,1,-80.219253,26.132971,72.3,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-037,5,-80.220483,26.13341,65.7,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-038,3,-80.219542,26.133539,72.0,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-039,5,-80.221105,26.133662,61.9,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-041,6,-80.220489,26.134278,63.4,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-042,3,-80.219591,26.13434,69.3,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-043,1,-80.219742,26.134887,66.0,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-044,5,-80.221131,26.135028,63.8,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+"Turnpike I-595 to Wiles Rd (2045 build, no walls)",TPK SB03,Broward,86470000,RSB03-045,2,-80.22028,26.135071,64.4,18340,1.76,3.23,65,none,Sunrise Blvd to I-595,exact
+Sawgrass Expressway (2022 existing),SAW EB01,Broward,86472000,REB01-001,2,-80.217822,26.299763,63.1,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW EB01,Broward,86472000,REB01-002,7,-80.217171,26.299877,60.7,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW EB01,Broward,86472000,REB01-003,6,-80.215493,26.299709,58.8,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW EB01,Broward,86472000,REB01-004,11,-80.214147,26.299797,59.1,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW EB01,Broward,86472000,REB01-005,2,-80.210968,26.299823,60.2,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW EB01,Broward,86472000,REB01-006,3,-80.21155,26.299638,56.4,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW EB01,Broward,86472000,REB01-007,5,-80.209601,26.299548,61.2,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW EB01,Broward,86472000,REB01-008,4,-80.210851,26.299389,57.9,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW EB01,Broward,86472000,REB01-009,4,-80.210668,26.299261,57.8,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW EB01,Broward,86472000,REB01-010,6,-80.209942,26.299031,57.8,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW EB01,Broward,86472000,REB01-011,2,-80.210458,26.298909,57.2,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW EB01,Broward,86472000,REB01-012,4,-80.211268,26.298711,55.5,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW EB01,Broward,86472000,REB01-013,2,-80.210776,26.298576,55.5,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW EB01,Broward,86472000,REB01-014,2,-80.208995,26.299195,58.0,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW EB01,Broward,86472000,REB01-015,3,-80.208002,26.299533,59.1,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW EB01,Broward,86472000,REB01-016,3,-80.207297,26.299167,58.9,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW EB01,Broward,86472000,REB01-017,3,-80.208089,26.299173,57.9,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW EB01,Broward,86472000,REB01-018,3,-80.207443,26.298824,58.5,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW EB01,Broward,86472000,REB01-019,20,-80.214709,26.299015,55.9,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW EB01,Broward,86472000,REB01-020,7,-80.215416,26.298826,53.2,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW EB01,Broward,86472000,REB01-021,15,-80.217156,26.298628,54.8,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW EB01,Broward,86472000,REB01-022,5,-80.209614,26.298479,56.2,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW EB01,Broward,86472000,REB01-023,6,-80.208634,26.298837,57.3,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW EB01,Broward,86472000,REB01-024,6,-80.205587,26.299199,59.2,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW EB01,Broward,86472000,REB01-025,3,-80.203625,26.29916,62.4,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW EB01,Broward,86472000,REB01-026,1,-80.205587,26.298977,59.6,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW EB01,Broward,86472000,REB01-027,1,-80.205609,26.298779,59.8,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW EB01,Broward,86472000,REB01-028,1,-80.2056,26.298603,59.8,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW EB01,Broward,86472000,REB01-029,6,-80.20377,26.298692,63.1,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW EB01,Broward,86472000,REB01-030,5,-80.204572,26.298411,61.1,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-002,1,-80.199771,26.297624,58.4,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-003,1,-80.199825,26.297797,60.1,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-004,1,-80.199895,26.297929,60.0,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-005,3,-80.199203,26.297647,59.0,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-006,2,-80.199055,26.297847,59.5,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-007,2,-80.199103,26.29804,59.6,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-008,1,-80.199385,26.298115,59.3,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-009,2,-80.199188,26.298369,60.3,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-010,2,-80.199,26.298555,59.7,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-011,2,-80.198778,26.298782,62.1,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-012,2,-80.198737,26.299011,63.4,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-013,4,-80.19883,26.298316,60.2,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-014,4,-80.198336,26.298895,63.0,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-015,1,-80.198337,26.299074,60.3,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-016,1,-80.198252,26.299246,65.2,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-017,1,-80.197788,26.299554,64.5,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-018,1,-80.197783,26.299403,64.8,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-019,1,-80.197756,26.299256,64.3,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-020,1,-80.197728,26.299097,63.4,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-021,1,-80.19776,26.298941,62.8,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-022,12,-80.195892,26.298758,61.9,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-023,8,-80.194054,26.298566,59.8,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-024,5,-80.196866,26.29845,58.1,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-025,6,-80.195951,26.298369,59.7,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-026,9,-80.197537,26.298299,60.3,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-027,2,-80.198129,26.298233,61.0,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-028,10,-80.194728,26.298194,58.7,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-029,8,-80.19628,26.297856,58.0,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-030,3,-80.193921,26.298077,57.8,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-031,1,-80.193322,26.299515,64.3,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-032,9,-80.192242,26.299343,62.3,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-033,2,-80.191105,26.299381,61.5,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-034,2,-80.191642,26.299166,58.2,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-035,9,-80.189278,26.299325,63.1,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-036,4,-80.193312,26.299234,62.6,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-037,7,-80.192763,26.299122,61.6,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-038,2,-80.190549,26.299123,59.7,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-039,8,-80.189615,26.299023,62.0,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-040,3,-80.193326,26.29897,61.0,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-041,7,-80.192009,26.298887,61.1,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-042,3,-80.190527,26.298845,60.6,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-043,7,-80.191285,26.2987,61.4,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-044,8,-80.189912,26.298622,62.4,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-045,2,-80.191791,26.29862,60.2,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-046,7,-80.193345,26.298534,59.1,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-047,3,-80.190489,26.298568,61.9,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-048,7,-80.188946,26.298343,62.3,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-049,5,-80.192569,26.298433,59.8,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-050,3,-80.191175,26.298244,59.9,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-051,3,-80.193224,26.298104,57.5,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-052,12,-80.192026,26.298165,59.6,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-053,1,-80.188947,26.298212,61.5,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW EB03,Broward,86472000,REB03-054,1,-80.188965,26.298053,60.7,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB01,Broward,86472000,RWB01-001,1,-80.217861,26.301471,62.0,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW WB01,Broward,86472000,RWB01-002,1,-80.217982,26.302247,57.2,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW WB01,Broward,86472000,RWB01-003,1,-80.218005,26.302667,55.4,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW WB01,Broward,86472000,RWB01-004,5,-80.2159,26.301172,59.9,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW WB01,Broward,86472000,RWB01-005,5,-80.213842,26.301474,58.2,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW WB01,Broward,86472000,RWB01-006,4,-80.215813,26.301884,56.6,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW WB01,Broward,86472000,RWB01-007,2,-80.213872,26.302215,55.0,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW WB01,Broward,86472000,RWB01-008,5,-80.212623,26.302627,53.6,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW WB01,Broward,86472000,RWB01-009,2,-80.210582,26.301825,56.4,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW WB01,Broward,86472000,RWB01-010,2,-80.210757,26.302203,55.1,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW WB01,Broward,86472000,RWB01-011,2,-80.210586,26.302601,54.1,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW WB01,Broward,86472000,RWB01-012,1,-80.208685,26.301045,59.1,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW WB01,Broward,86472000,RWB01-013,1,-80.20901,26.301175,58.7,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW WB01,Broward,86472000,RWB01-014,1,-80.210011,26.301604,57.1,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW WB01,Broward,86472000,RWB01-016,1,-80.20986,26.302223,55.7,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW WB01,Broward,86472000,RWB01-018,1,-80.209799,26.302614,54.6,8200,1.33,2.0,65,existing,West of US 441,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-001a,6,-80.199364,26.300856,59.3,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,same building
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-002a,6,-80.199373,26.30103,57.4,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,same building
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-003a,2,-80.199615,26.301318,59.8,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,same building
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-004a,2,-80.199621,26.301402,59.5,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,same building
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-005a,2,-80.199621,26.301615,58.8,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,same building
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-006a,2,-80.199615,26.301687,58.6,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,same building
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-007a,2,-80.199611,26.301887,58.2,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,same building
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-008a,2,-80.199619,26.301958,58.5,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,same building
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-009a,2,-80.199626,26.302154,57.3,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,same building
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-010a,2,-80.199611,26.302217,57.2,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,same building
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-011a,2,-80.198499,26.30091,59.3,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,same building
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-012a,2,-80.198478,26.300985,57.8,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,same building
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-013a,2,-80.198479,26.301181,55.5,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,same building
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-014a,2,-80.198507,26.301246,55.0,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,same building
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-015a,6,-80.198998,26.30214,55.1,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,same building
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-016a,6,-80.198166,26.30064,59.4,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,same building
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-017a,6,-80.198344,26.300735,53.5,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,same building
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-018a,6,-80.198584,26.301389,56.0,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,same building
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-019a,6,-80.198355,26.301758,52.7,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,same building
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-021a,4,-80.198864,26.301785,52.7,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,same building
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-022a,4,-80.197907,26.301951,54.8,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,same building
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-023a,4,-80.199024,26.301946,55.4,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,same building
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-024a,2,-80.19819,26.302332,51.2,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,same building
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-025a,2,-80.197537,26.302376,51.1,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,same building
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-026a,2,-80.197354,26.300973,56.8,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,same building
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-027a,2,-80.197786,26.301267,56.0,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,same building
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-028a,2,-80.197138,26.301449,53.9,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,same building
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-029a,2,-80.197136,26.301546,52.8,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,same building
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-030a,2,-80.197683,26.30143,51.7,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,same building
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-031a,2,-80.197676,26.301551,51.2,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,same building
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-032,2,-80.196852,26.300814,59.7,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-033,2,-80.196663,26.300973,58.7,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-034,2,-80.196489,26.301128,57.9,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-035,2,-80.196352,26.301259,57.4,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-036,2,-80.196203,26.301385,57.0,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-037,2,-80.196045,26.301555,56.3,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-038,2,-80.195893,26.3017,55.9,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-039,15,-80.195138,26.301828,56.3,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-040,3,-80.196858,26.301405,56.5,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-041,4,-80.196498,26.301658,55.3,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-042,3,-80.196971,26.301835,52.4,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-043,2,-80.196283,26.301831,54.7,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-044,4,-80.196164,26.301953,54.4,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-045,3,-80.196315,26.302154,51.6,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-046,3,-80.196418,26.302265,51.9,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-047,4,-80.194958,26.30219,53.6,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-048,4,-80.194931,26.30231,51.1,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-049,1,-80.19428,26.301787,55.3,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-050,1,-80.193899,26.302139,55.1,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-051,1,-80.193863,26.302261,54.5,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-052,1,-80.193361,26.302262,53.5,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-053,1,-80.193383,26.302115,54.4,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-054,1,-80.19337,26.301967,55.1,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-055,1,-80.193379,26.301814,55.6,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-056,1,-80.193402,26.301649,56.2,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-057,1,-80.193387,26.301506,56.5,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-058,1,-80.193368,26.30135,56.8,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-059,1,-80.193403,26.301197,57.4,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-060,1,-80.193374,26.301046,57.7,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-061,1,-80.19336,26.300893,58.5,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-062,1,-80.193229,26.300667,59.7,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-063,9,-80.19217,26.300588,59.5,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-064,1,-80.191359,26.30065,59.7,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-065,1,-80.191222,26.300899,58.9,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-066,3,-80.192539,26.300987,59.2,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-067,4,-80.192731,26.301103,59.0,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-068,1,-80.19129,26.301122,57.8,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-069,3,-80.191995,26.301268,59.0,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-070,3,-80.191994,26.301439,58.5,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-071,3,-80.192437,26.301582,56.9,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-072,3,-80.192005,26.301732,57.7,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-073,3,-80.192708,26.301865,56.4,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-074,3,-80.191994,26.302033,56.9,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-075,2,-80.191755,26.301986,56.7,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-076,1,-80.190693,26.302411,57.1,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-077,2,-80.190091,26.302511,57.6,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-078,3,-80.189944,26.302382,58.3,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-079,3,-80.189854,26.302272,58.9,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-080,3,-80.190618,26.302187,56.7,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-081,3,-80.190717,26.302073,56.6,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-082,3,-80.190828,26.301923,57.4,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-083,3,-80.19094,26.301791,57.9,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-084,3,-80.190586,26.301619,59.0,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-085,3,-80.190493,26.301754,58.4,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-086,3,-80.190384,26.30188,58.4,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-087,3,-80.190279,26.302008,58.7,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-088,4,-80.189739,26.302049,59.0,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-089,4,-80.189709,26.301848,60.1,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-090,3,-80.190165,26.301689,57.8,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-091,3,-80.190088,26.301558,58.2,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-092,3,-80.189996,26.301414,59.0,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-093,3,-80.189903,26.301288,60.3,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-094,3,-80.18955,26.301657,61.3,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-095,3,-80.189465,26.301555,62.6,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-096,6,-80.189733,26.30112,60.4,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-097,6,-80.188977,26.301456,61.0,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-098,2,-80.188817,26.301501,61.5,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-099,10,-80.18917,26.301029,58.8,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-100,4,-80.188919,26.301105,58.8,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB03,Broward,86472000,RWB03-101,2,-80.188807,26.301131,58.2,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB05,Broward,86472000,RWB05-001,1,-80.186079,26.302182,61.5,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB05,Broward,86472000,RWB05-003,1,-80.186213,26.302316,66.4,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB05,Broward,86472000,RWB05-004,1,-80.186127,26.302591,64.5,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB05,Broward,86472000,RWB05-005,1,-80.186028,26.302746,64.3,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW WB05,Broward,86472000,RWB05-010,1,-80.186203,26.302784,62.8,9379,1.33,2.0,65,existing,US 441 to Lyons Rd,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-001,1,-80.168393,26.295553,71.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-002,1,-80.168318,26.295518,70.8,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-003,1,-80.168271,26.2955,70.0,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-004,1,-80.168166,26.295203,69.3,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-005,1,-80.167987,26.295119,68.7,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-006,1,-80.167863,26.295093,68.1,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-007,30,-80.16836,26.295985,73.4,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-008,2,-80.168098,26.295849,66.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-009,2,-80.167999,26.296263,62.8,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-010,2,-80.167937,26.295852,64.6,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-011,2,-80.167685,26.295506,64.3,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-012,1,-80.167822,26.296263,62.6,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-013,1,-80.167786,26.296374,62.7,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-014,2,-80.167558,26.295869,62.6,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-015,7,-80.168175,26.296885,66.4,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-016,7,-80.168077,26.297309,63.2,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-017,7,-80.167826,26.297502,63.0,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-018,7,-80.167746,26.29761,62.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-019,4,-80.167883,26.29679,62.8,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-020,4,-80.168192,26.298311,66.3,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-021,8,-80.16784,26.298405,62.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-022,5,-80.167588,26.297407,63.0,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-023,4,-80.167671,26.296888,62.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-024,5,-80.167474,26.297098,63.1,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-025,5,-80.167585,26.296465,62.7,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-026,4,-80.167265,26.296977,62.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-027,2,-80.167163,26.297004,62.8,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-028,2,-80.167049,26.297182,62.5,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-029,3,-80.167669,26.295213,65.5,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-030,3,-80.167447,26.295391,64.5,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-031,3,-80.167325,26.295543,63.5,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-032,3,-80.167452,26.296031,62.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-033,3,-80.167358,26.296261,62.5,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-034,3,-80.167318,26.296363,62.3,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-035,3,-80.167252,26.296558,62.2,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-036,3,-80.166932,26.2964,62.0,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-037,3,-80.166832,26.296859,61.7,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-038,3,-80.166738,26.297031,61.5,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-039,3,-80.166653,26.297269,61.4,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-040,3,-80.166566,26.29746,61.2,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-041,2,-80.166979,26.297351,62.0,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-042,2,-80.166907,26.297582,62.1,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-043,2,-80.167081,26.297476,62.4,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-044,2,-80.167379,26.297532,62.6,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-045,4,-80.167639,26.298113,63.1,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-046,4,-80.167462,26.297548,63.0,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-047,4,-80.16745,26.298115,62.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-048,4,-80.167093,26.29816,62.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-049,2,-80.167118,26.298498,62.2,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-050,2,-80.167039,26.298498,61.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-051,5,-80.166819,26.298034,61.7,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-052,5,-80.166905,26.29835,61.5,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-053,4,-80.166846,26.299044,61.2,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-054,3,-80.167223,26.299122,62.6,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-055,3,-80.167095,26.299328,61.2,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-056,3,-80.167502,26.299112,63.4,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-057,1,-80.167564,26.299654,61.7,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-058,3,-80.167472,26.298696,63.8,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-059,3,-80.167745,26.299108,64.1,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-060,3,-80.167817,26.299642,61.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-061,3,-80.167732,26.298672,63.4,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-062,2,-80.168053,26.299113,62.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-063,2,-80.168167,26.29901,66.4,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-064,18,-80.168368,26.298906,73.3,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-065,6,-80.168366,26.299809,72.3,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-066,6,-80.168158,26.299884,66.2,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-067,6,-80.168432,26.300356,72.1,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-068,6,-80.168038,26.300435,66.4,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-069,3,-80.168402,26.30072,71.5,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-070,3,-80.168417,26.300991,71.1,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-071,3,-80.168447,26.301213,70.6,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-072,1,-80.168386,26.301292,70.6,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-073,1,-80.168279,26.301467,70.4,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-074,1,-80.168266,26.301751,70.3,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-075,3,-80.168032,26.301411,67.4,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-076,3,-80.167747,26.30143,64.6,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-077,3,-80.167976,26.300707,66.6,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-078,3,-80.167825,26.300878,66.1,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-079,8,-80.16771,26.300717,62.1,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-080,2,-80.167541,26.301253,62.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-081,3,-80.167047,26.301191,62.7,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-082,3,-80.16689,26.301373,62.8,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-083,1,-80.167507,26.299874,61.4,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-084,4,-80.167338,26.300323,60.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-085,2,-80.167285,26.300905,60.6,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-086,3,-80.166765,26.300958,61.2,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-087,4,-80.167026,26.299989,60.0,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-088,3,-80.1667,26.300516,60.8,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-090,3,-80.165839,26.301736,58.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB01,Broward,86470000,RNB01-091,2,-80.165504,26.301748,58.2,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-001a,1,-80.169075,26.31787,65.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-002a,2,-80.169254,26.317957,65.8,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-003a,1,-80.16953,26.318773,66.2,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-004a,2,-80.169502,26.319073,67.7,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-005a,1,-80.168899,26.317896,60.2,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-006a,2,-80.168574,26.317957,58.1,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-007a,1,-80.169335,26.318823,58.7,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-008a,2,-80.168746,26.318797,64.2,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-009a,2,-80.168715,26.318958,65.0,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-010a,2,-80.168492,26.317932,64.4,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-011a,2,-80.168626,26.318468,57.3,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-012a,2,-80.168354,26.317749,64.4,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-013a,1,-80.168501,26.318774,60.7,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-014a,1,-80.168485,26.318904,62.5,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-015a,2,-80.168208,26.31801,57.0,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-016a,2,-80.168125,26.318053,59.3,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-017a,2,-80.168349,26.318922,61.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-018a,2,-80.168006,26.317908,65.1,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-019a,2,-80.167929,26.318132,58.3,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-020a,3,-80.168176,26.318583,55.7,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-021a,1,-80.168171,26.318916,60.0,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-022a,2,-80.167823,26.317863,65.5,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-023a,1,-80.167853,26.318333,63.4,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-024a,1,-80.167699,26.317899,65.1,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-025a,2,-80.167834,26.318449,61.1,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-026a,2,-80.167581,26.317873,62.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-027a,2,-80.167763,26.318624,59.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-028a,2,-80.167624,26.318594,60.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-029,3,-80.16958,26.319802,69.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-030,12,-80.169638,26.32116,70.2,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-031,11,-80.169195,26.32101,65.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-032,2,-80.169169,26.319806,66.3,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-033,1,-80.169452,26.319307,66.2,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-034,1,-80.16886,26.319514,67.1,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-035,1,-80.168705,26.319412,66.0,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-036,1,-80.16903,26.322249,64.2,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-037,10,-80.168938,26.321504,64.7,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-038,1,-80.168695,26.319667,61.5,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-039,3,-80.168745,26.320501,64.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-040,4,-80.168516,26.32001,64.4,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-041,3,-80.168602,26.321047,65.7,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-042,2,-80.168501,26.322072,64.0,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-043,3,-80.168399,26.321502,64.5,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-044,11,-80.168208,26.319547,63.0,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-045,2,-80.168306,26.322265,63.5,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-046,5,-80.168036,26.321495,62.7,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-047,1,-80.16792,26.321743,63.3,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-048,1,-80.168028,26.322258,62.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-049,1,-80.167743,26.321728,61.7,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-050,11,-80.167871,26.320821,61.4,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-051,17,-80.169624,26.32488,69.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-052,16,-80.169227,26.323794,68.4,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-053,6,-80.168919,26.323002,64.6,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-054,2,-80.169024,26.324025,64.6,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-055,8,-80.168952,26.325819,64.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-056,2,-80.168795,26.323877,66.3,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-057,13,-80.168553,26.324481,65.3,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-058,4,-80.168216,26.323212,63.3,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-059,4,-80.168347,26.32403,64.1,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-060,3,-80.168264,26.325222,62.3,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-061,2,-80.168265,26.325805,61.4,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-062,5,-80.168139,26.324706,62.4,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-063,4,-80.16969,26.326431,71.3,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-064,2,-80.169716,26.326692,70.8,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-065,1,-80.169709,26.327151,71.1,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-066,1,-80.169517,26.327133,68.5,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-067,1,-80.169352,26.327173,67.4,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-068,1,-80.169199,26.327094,65.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-069,2,-80.169255,26.326699,66.8,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-070,1,-80.169099,26.326736,65.2,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-071,1,-80.169036,26.327174,65.5,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-072,2,-80.168951,26.326722,64.4,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-073,1,-80.168856,26.327118,64.2,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-074,3,-80.168783,26.326727,63.7,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-075,1,-80.168698,26.327142,63.6,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-076,2,-80.168641,26.326741,62.6,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-077,1,-80.168537,26.32717,62.8,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-078,4,-80.168491,26.326716,61.8,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-079,1,-80.168367,26.327142,61.7,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-080,2,-80.168336,26.326741,61.1,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-081,1,-80.168209,26.327172,61.1,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-082,2,-80.168185,26.326737,60.6,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-083,1,-80.168047,26.327173,60.4,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW NB03,Broward,86470000,RNB03-084,2,-80.168029,26.326732,60.0,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-001a,1,-80.170892,26.290265,56.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-002a,1,-80.170981,26.290387,56.5,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-003a,2,-80.170662,26.289177,58.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-004a,2,-80.170986,26.289786,56.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-005a,2,-80.170448,26.289163,61.4,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-006a,2,-80.170802,26.289781,60.5,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-007a,1,-80.170307,26.289261,60.5,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-008a,1,-80.170177,26.289277,60.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-009a,1,-80.170065,26.28929,60.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-010a,1,-80.169894,26.28928,61.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-011a,1,-80.170608,26.289957,59.6,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-012a,1,-80.170483,26.289958,60.8,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-013a,1,-80.170358,26.289956,62.5,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-014a,1,-80.170227,26.289955,64.8,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-015a,2,-80.170783,26.290426,54.7,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-016a,2,-80.170836,26.291059,59.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-017a,4,-80.170685,26.291053,61.2,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-018a,4,-80.170526,26.290589,62.8,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-019a,2,-80.170416,26.290433,60.3,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-020a,2,-80.169847,26.290867,63.4,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-021a,4,-80.17169,26.290982,56.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-022a,2,-80.171428,26.291614,60.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-023a,2,-80.17134,26.291689,61.7,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-024a,2,-80.17108,26.291448,55.0,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-025a,2,-80.170947,26.291614,62.8,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-026a,2,-80.171288,26.291022,57.2,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-027a,2,-80.170704,26.291609,64.1,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-028a,4,-80.169752,26.289331,62.6,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-029a,4,-80.169513,26.289231,72.4,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-030a,8,-80.169597,26.291102,59.1,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-031a,8,-80.170032,26.290542,71.1,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-032a,2,-80.17043,26.291598,62.2,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-033a,2,-80.170308,26.291762,67.1,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-034a,2,-80.169583,26.291323,67.8,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-035a,2,-80.170058,26.291751,70.3,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-036,2,-80.170998,26.292429,63.6,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-037,2,-80.170856,26.292527,64.0,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-038,2,-80.170677,26.292624,64.7,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-039,4,-80.171489,26.294345,62.2,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-040,1,-80.171568,26.296463,62.0,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-041,3,-80.171421,26.296468,62.5,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-042,5,-80.171225,26.296466,63.4,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-043,7,-80.171091,26.296481,63.8,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-044,19,-80.170862,26.294789,64.2,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-045,3,-80.170698,26.295277,65.2,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-046,27,-80.170474,26.293819,65.0,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-047,27,-80.17002,26.293407,65.4,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-048,4,-80.170096,26.295288,69.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-049,20,-80.169896,26.295299,72.5,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-050,20,-80.169698,26.294226,75.7,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-051,1,-80.171921,26.301366,62.1,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-052,1,-80.171771,26.301338,62.8,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-053,1,-80.171615,26.301354,62.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-054,1,-80.171455,26.301339,63.5,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-055,1,-80.171298,26.301401,63.1,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-056,1,-80.17114,26.301372,63.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-057,1,-80.170992,26.301386,64.4,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-058,1,-80.170843,26.301392,65.2,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-059,1,-80.170699,26.301382,65.7,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-060,1,-80.170527,26.301536,67.0,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-061,36,-80.169968,26.298345,72.5,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-062,6,-80.17006,26.300777,71.2,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB01,Broward,86470000,RSB01-063,4,-80.170211,26.301492,70.1,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-001,5,-80.170226,26.309817,74.6,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-002,7,-80.170279,26.31095,74.6,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-003,15,-80.170327,26.312712,75.4,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-004,1,-80.170375,26.313702,75.6,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-005,1,-80.170539,26.313786,73.2,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-006,1,-80.170467,26.309204,70.0,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-007,2,-80.170593,26.30968,69.3,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-008,20,-80.170676,26.311797,69.4,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-009,1,-80.170757,26.31379,70.3,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-010,1,-80.170658,26.313447,68.2,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-011,1,-80.17096,26.313289,69.4,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-012,2,-80.170795,26.30921,67.6,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-013,2,-80.170909,26.309233,65.8,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-014,2,-80.170942,26.309748,66.4,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-015,3,-80.171077,26.309686,65.0,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-016,3,-80.171078,26.313764,65.4,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-017,3,-80.171342,26.313733,62.4,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-018,14,-80.171198,26.311586,66.5,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-019,5,-80.171245,26.310245,66.0,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-020,4,-80.171394,26.310643,65.4,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-021,1,-80.171446,26.309194,61.5,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-022,5,-80.17163,26.30975,62.5,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-023,11,-80.171621,26.312191,64.6,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-024,3,-80.171491,26.313223,64.0,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-025,1,-80.171658,26.313734,61.0,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-026,4,-80.17147,26.312601,64.0,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-027,2,-80.17194,26.313207,62.5,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-028,2,-80.172111,26.3137,58.8,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-029,1,-80.17202,26.312907,62.7,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-030,1,-80.172175,26.312908,62.0,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-031,13,-80.17183,26.31146,63.8,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-032,2,-80.171742,26.31026,63.5,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-033,3,-80.171765,26.309202,59.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-034,1,-80.171932,26.309204,58.8,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-035,2,-80.172038,26.3097,60.5,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-036,3,-80.17191,26.310554,62.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-037,2,-80.171893,26.309941,62.3,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-038,4,-80.172184,26.310446,61.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-039,2,-80.172295,26.309205,59.1,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-040,1,-80.172336,26.309759,60.6,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB02,Broward,86470000,RSB02-041,13,-80.172181,26.311715,62.3,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,exact
+Sawgrass Expressway (2022 existing),SAW SB03,Broward,86470000,RSB03-001a,8,-80.170352,26.313903,69.4,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB03,Broward,86470000,RSB03-002a,2,-80.170396,26.31419,68.7,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB03,Broward,86470000,RSB03-003a,2,-80.170768,26.31415,64.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB03,Broward,86470000,RSB03-004a,4,-80.170329,26.314527,72.3,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB03,Broward,86470000,RSB03-005a,8,-80.170983,26.314995,65.2,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB03,Broward,86470000,RSB03-006a,4,-80.170359,26.315012,72.7,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB03,Broward,86470000,RSB03-007a,2,-80.170661,26.315068,63.4,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB03,Broward,86470000,RSB03-008a,2,-80.171064,26.315449,57.6,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB03,Broward,86470000,RSB03-009a,8,-80.170428,26.315786,73.3,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB03,Broward,86470000,RSB03-010a,2,-80.170813,26.316109,68.6,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB03,Broward,86470000,RSB03-011a,2,-80.170974,26.316096,57.3,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB03,Broward,86470000,RSB03-012a,4,-80.170615,26.315563,59.0,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB03,Broward,86470000,RSB03-013a,2,-80.171231,26.315996,58.4,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB03,Broward,86470000,RSB03-014a,2,-80.171396,26.315961,58.7,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB03,Broward,86470000,RSB03-015a,2,-80.171366,26.315709,58.1,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB03,Broward,86470000,RSB03-016a,2,-80.171525,26.315696,59.3,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB03,Broward,86470000,RSB03-017a,2,-80.171651,26.3157,59.3,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB03,Broward,86470000,RSB03-018a,4,-80.171801,26.315691,59.1,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB03,Broward,86470000,RSB03-019a,4,-80.172096,26.315659,58.8,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB03,Broward,86470000,RSB03-020a,2,-80.171975,26.316095,60.0,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB03,Broward,86470000,RSB03-021a,6,-80.172134,26.31674,58.5,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB03,Broward,86470000,RSB03-022a,4,-80.171975,26.316537,60.0,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB03,Broward,86470000,RSB03-023a,6,-80.171821,26.31694,58.6,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB03,Broward,86470000,RSB03-024a,6,-80.171492,26.316886,60.8,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB03,Broward,86470000,RSB03-025a,4,-80.171332,26.316551,64.3,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB03,Broward,86470000,RSB03-026a,6,-80.171195,26.317049,60.5,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB03,Broward,86470000,RSB03-027a,6,-80.170965,26.317195,66.6,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB03,Broward,86470000,RSB03-028a,4,-80.170801,26.316565,69.9,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+Sawgrass Expressway (2022 existing),SAW SB03,Broward,86470000,RSB03-029a,6,-80.170667,26.317086,72.5,8200,2.26,4.56,65,existing,Turnpike mainline near Sawgrass interchange,same building
+SR 429 Western Beltway (2018 existing),SR429 NSA 2,Orange,75320000,2-1,7,-81.605134,28.514197,62.9,6040,4.31,2.69,70,none,report map D1-2,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 2,Orange,75320000,2-1.9,1,-81.604989,28.514326,62.5,6040,4.31,2.69,70,none,report map D1-2,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 2,Orange,75320000,2-1.5,1,-81.604319,28.514639,62.8,6040,4.31,2.69,70,none,report map D1-2,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 2,Orange,75320000,2-1.3,1,-81.604004,28.514823,63.0,6040,4.31,2.69,70,none,report map D1-2,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 2,Orange,75320000,2-1.2,1,-81.603832,28.514886,63.5,6040,4.31,2.69,70,none,report map D1-2,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 2,Orange,75320000,2-2.1,1,-81.603256,28.515032,63.6,6040,4.31,2.69,70,none,report map D1-2,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 2,Orange,75320000,2-3,4,-81.602148,28.515293,65.2,6040,4.31,2.69,70,none,report map D1-2,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 2,Orange,75320000,2-4,1,-81.601692,28.515396,65.7,6040,4.31,2.69,70,none,report map D1-2,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 2,Orange,75320000,2-5,1,-81.601535,28.515588,64.9,6040,4.31,2.69,70,none,report map D1-2,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 2,Orange,75320000,2-8,1,-81.600199,28.515838,63.3,6040,4.31,2.69,70,none,report map D1-2,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 2,Orange,75320000,2-10,1,-81.599981,28.515569,66.0,6040,4.31,2.69,70,none,report map D1-2,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 2,Orange,75320000,2-11,7,-81.599245,28.515523,68.6,6040,4.31,2.69,70,none,report map D1-2,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 2,Orange,75320000,2-20,6,-81.59915,28.515989,63.7,6040,4.31,2.69,70,none,report map D1-2,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 1,Orange,75320000,1-9,1,-81.606303,28.510314,66.1,6040,4.31,2.69,70,none,report map D1-2,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 1,Orange,75320000,1-12,1,-81.605587,28.510683,66.1,6040,4.31,2.69,70,none,report map D1-2,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 1,Orange,75320000,1-22,1,-81.605576,28.510187,64.9,6040,4.31,2.69,70,none,report map D1-2,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 12,Orange,75320000,12-1,1,-81.554665,28.573511,59.9,6040,4.31,2.69,70,none,report map D2-7,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 12,Orange,75320000,12-3,1,-81.554637,28.573846,59.5,6040,4.31,2.69,70,none,report map D2-7,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 12,Orange,75320000,12-6,1,-81.554647,28.574186,59.5,6040,4.31,2.69,70,none,report map D2-7,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 12,Orange,75320000,12-8,1,-81.554677,28.57441,59.4,6040,4.31,2.69,70,none,report map D2-7,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 12,Orange,75320000,12-9,1,-81.554673,28.574597,59.2,6040,4.31,2.69,70,none,report map D2-7,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 12,Orange,75320000,12-10,1,-81.554661,28.574736,59.0,6040,4.31,2.69,70,none,report map D2-7,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 12,Orange,75320000,12-13,1,-81.554696,28.574955,59.1,6040,4.31,2.69,70,none,report map D2-7,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 12,Orange,75320000,12-20,1,-81.555595,28.575233,61.4,6040,4.31,2.69,70,none,report map D2-7,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 12,Orange,75320000,12-26,1,-81.55569,28.576063,62.6,6040,4.31,2.69,70,none,report map D2-7,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 12,Orange,75320000,12-31,1,-81.555705,28.576624,63.0,6040,4.31,2.69,70,none,report map D2-7,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 12,Orange,75320000,12-32,1,-81.5557,28.576733,62.9,6040,4.31,2.69,70,none,report map D2-7,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 12,Orange,75320000,12-37,1,-81.555285,28.57607,61.0,6040,4.31,2.69,70,none,report map D2-7,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 12,Orange,75320000,12-39,1,-81.555262,28.576714,61.3,6040,4.31,2.69,70,none,report map D2-7,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 12,Orange,75320000,12-42,1,-81.554239,28.573577,58.5,6040,4.31,2.69,70,none,report map D2-7,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 12,Orange,75320000,12-45,1,-81.554228,28.574456,58.5,6040,4.31,2.69,70,none,report map D2-7,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 12,Orange,75320000,12-48,1,-81.554309,28.575055,58.5,6040,4.31,2.69,70,none,report map D2-7,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 13,Orange,75320000,13-1,1,-81.558525,28.57667,62.4,6040,4.31,2.69,70,none,report map D2-7,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 14,Orange,75320000,14-1,1,-81.556145,28.578025,63.8,6040,4.31,2.69,70,none,report map D2-7,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 14,Orange,75320000,14-3,1,-81.555871,28.577997,62.7,6040,4.31,2.69,70,none,report map D2-7,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 14,Orange,75320000,14-4,1,-81.555887,28.578302,61.6,6040,4.31,2.69,70,none,report map D2-7,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 14,Orange,75320000,14-5,1,-81.555561,28.57798,61.0,6040,4.31,2.69,70,none,report map D2-7,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 14,Orange,75320000,14-8,1,-81.555182,28.577268,60.5,6040,4.31,2.69,70,none,report map D2-7,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 14,Orange,75320000,14-10,1,-81.55513,28.578006,59.5,6040,4.31,2.69,70,none,report map D2-7,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 14,Orange,75320000,14-11,1,-81.555105,28.578327,59.7,6040,4.31,2.69,70,none,report map D2-7,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 22,Orange,75320000,22-4,1,-81.538307,28.618388,61.6,6040,4.31,2.69,70,none,report map D3-3,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 22,Orange,75320000,22-5,1,-81.538375,28.619129,58.5,6040,4.31,2.69,70,none,report map D3-3,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 22,Orange,75320000,22-6,1,-81.53831,28.62043,58.6,6040,4.31,2.69,70,none,report map D3-3,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 23,Orange,75320000,23-4,1,-81.537983,28.621869,59.8,6040,4.31,2.69,70,none,report map D3-3,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 23,Orange,75320000,23-3,1,-81.537736,28.621896,60.5,6040,4.31,2.69,70,none,report map D3-3,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 23,Orange,75320000,23-2,1,-81.5373,28.621877,62.3,6040,4.31,2.69,70,none,report map D3-3,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 23,Orange,75320000,23-1,1,-81.536989,28.622657,63.6,6040,4.31,2.69,70,none,report map D3-3,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 24,Orange,75320000,24-1.1,1,-81.535635,28.622957,66.0,6040,4.31,2.69,70,none,report map D3-3,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 24,Orange,75320000,24-1.3,1,-81.535728,28.62339,66.6,6040,4.31,2.69,70,none,report map D3-3,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 24,Orange,75320000,24-1.6,1,-81.535832,28.623929,66.5,6040,4.31,2.69,70,none,report map D3-3,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 24,Orange,75320000,24-1.10,1,-81.536006,28.624637,65.5,6040,4.31,2.69,70,none,report map D3-3,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 24,Orange,75320000,24-1.14,1,-81.536198,28.625368,64.6,6040,4.31,2.69,70,none,report map D3-3,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 24,Orange,75320000,24-2.2,1,-81.535174,28.622839,63.2,6040,4.31,2.69,70,none,report map D3-3,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 24,Orange,75320000,24-2.4,1,-81.535379,28.62392,61.6,6040,4.31,2.69,70,none,report map D3-3,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 24,Orange,75320000,24-3.2,1,-81.535095,28.623376,60.8,6040,4.31,2.69,70,none,report map D3-3,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 24,Orange,75320000,24-3.5,1,-81.535249,28.624788,57.4,6040,4.31,2.69,70,none,report map D3-3,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 21,Orange,75320000,21-2,4,-81.535732,28.617764,68.9,6040,4.31,2.69,70,none,report map D3-3,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 21,Orange,75320000,21-4,1,-81.535689,28.618628,69.3,6040,4.31,2.69,70,none,report map D3-3,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 21,Orange,75320000,21-8,1,-81.535376,28.618591,62.9,6040,4.31,2.69,70,none,report map D3-3,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 21,Orange,75320000,21-12,1,-81.535129,28.617834,63.1,6040,4.31,2.69,70,none,report map D3-3,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 21,Orange,75320000,21-25,1,-81.534699,28.617785,59.0,6040,4.31,2.69,70,none,report map D3-3,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 21,Orange,75320000,21-27,1,-81.534651,28.61878,59.6,6040,4.31,2.69,70,none,report map D3-3,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 21,Orange,75320000,21-29,1,-81.534612,28.619256,60.5,6040,4.31,2.69,70,none,report map D3-3,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 21,Orange,75320000,21-33,1,-81.534737,28.620031,61.1,6040,4.31,2.69,70,none,report map D3-3,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 21,Orange,75320000,21-38,1,-81.534792,28.620981,62.0,6040,4.31,2.69,70,none,report map D3-3,map georeferenced to Census streets
+SR 429 Western Beltway (2018 existing),SR429 NSA 21,Orange,75320000,21-39,1,-81.534703,28.621224,61.2,6040,4.31,2.69,70,none,report map D3-3,map georeferenced to Census streets

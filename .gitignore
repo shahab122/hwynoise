@@ -1,0 +1,6 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+hwynoise_data/
+*.pkl
+.ipynb_checkpoints/
