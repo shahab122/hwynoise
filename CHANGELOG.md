@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.1 (unreleased)
+- Fix: dashboard export could write empty map shapes and infinite county extents on some JupyterHub setups, where PROJ returned infinite coordinates for the NAD83 to WGS84 step. The export now converts with the inverse map projection only (no datum grids) and stops with a clear error if coordinates are not valid longitude/latitude.
+
 ## 0.1.0 (2026-12-25)
 First package release, built from the notebooks of florida-noise-hotspots v1.0.0 (the paper's code).
 - Installable package with a command line (`hwynoise run`, `run-all`, `export-dashboard`, `imagery-check`).

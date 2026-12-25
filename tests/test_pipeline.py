@@ -53,3 +53,10 @@ def test_export_dashboard(run, tmp_path):
     assert idx["counties"][0]["n_hotspots"] == 5
     hs = json.load(open(tmp_path / "site" / "data" / "synthetic" / "hotspots.geojson"))
     assert isinstance(hs["features"][0]["properties"]["impacted_units"], (int, float))
+    # every shape has real coordinates and the county extent is finite longitude/latitude
+    import math
+    b = idx["counties"][0]["bbox"]
+    assert all(math.isfinite(v) for v in b) and -180 <= b[0] < b[2] <= 180 and -90 <= b[1] < b[3] <= 90
+    for layer in ("hotspots", "walls", "homes"):
+        g = json.load(open(tmp_path / "site" / "data" / "synthetic" / f"{layer}.geojson"))
+        assert all(f["geometry"] is not None for f in g["features"]), layer

@@ -4,7 +4,7 @@ pass state DOT criteria. A screening model, not FHWA TNM.
     import hwynoise
     run = hwynoise.run_county("Orange", state="FL", area="test")
 """
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 from .settings import Criteria, CRITERIA, Settings, for_state
 from .pipeline import Run, run_county, run_counties

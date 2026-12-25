@@ -30,8 +30,25 @@ def clean(df):
         if df[c].dtype == bool: df[c] = df[c].astype(bool)
     return df.replace([np.inf, -np.inf], np.nan)
 
+def lonlat(gdf):
+    """Longitude/latitude for the web map.
+
+    Converts to the layer's own geographic CRS (for NAD83 UTM zones, NAD83 lon/lat), which is
+    only the inverse map projection and needs no datum grids, then labels it WGS84. The datum
+    difference (about 1 m in Florida) is far below what the dashboard shows. A direct NAD83 to
+    WGS84 transformation can silently return infinite coordinates when PROJ picks a grid-based
+    method whose grid is missing, which is what happened on some JupyterHub setups.
+    """
+    g = gdf.to_crs(gdf.crs.geodetic_crs) if gdf.crs is not None and gdf.crs.is_projected else gdf
+    g = g.set_crs(4326, allow_override=True)
+    b = g.total_bounds
+    if len(g) and not (np.isfinite(b).all() and -180 <= b[0] <= b[2] <= 180 and -90 <= b[1] <= b[3] <= 90):
+        raise RuntimeError(f"Coordinate conversion to longitude/latitude failed (bounds {b}). "
+                           "Check the PROJ installation, e.g. run with PROJ_DATA and PROJ_LIB unset.")
+    return g
+
 def write(gdf, path, precision=5):
-    gdf.to_crs(4326).to_file(path, driver="GeoJSON", COORDINATE_PRECISION=precision)
+    lonlat(gdf).to_file(path, driver="GeoJSON", COORDINATE_PRECISION=precision)
 
 def summary(sbg):
     s = pd.read_csv(sbg, index_col=0)["All hotspots"]
@@ -62,8 +79,10 @@ def export(results, site, version=None):
         h = h[h.leq >= HOME_MIN_DB].copy(); h["leq"] = h.leq.round(1)
         h["hotspot"] = h.hotspot.fillna(-1).astype(int)
         write(clean(h[["units", "leq", "hotspot", "has_barrier", "geometry"]]), out / key / "homes.geojson")
-        b = hs.to_crs(4326).total_bounds
-        if len(h): b = np.r_[np.minimum(b[:2], h.to_crs(4326).total_bounds[:2]), np.maximum(b[2:], h.to_crs(4326).total_bounds[2:])]
+        b = lonlat(hs).total_bounds
+        if len(h):
+            hb = lonlat(h).total_bounds
+            b = np.r_[np.minimum(b[:2], hb[:2]), np.maximum(b[2:], hb[2:])]
         index.append({"key": key, "name": name, "bbox": [round(float(v), 5) for v in b],
                       **({"summary": summary(d / "summary_by_group.csv")} if (d / "summary_by_group.csv").exists() else {}),
                       "n_hotspots": int(len(hs)), "n_homes_shown": int(len(h))})
