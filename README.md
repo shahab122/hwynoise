@@ -4,6 +4,8 @@ Screening of unprotected residential highway noise hotspots, and of the noise wa
 
 **Dashboard:** https://shahab122.github.io/hwynoise/
 
+![Dashboard: Orange County hotspots and candidate walls](docs/dashboard.png)
+
 For each county, hwynoise:
 
 1. estimates worst-hour traffic noise at every home within 300 m of a limited-access highway (FHWA TNM emission levels, existing walls, rows of homes),

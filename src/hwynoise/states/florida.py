@@ -109,7 +109,7 @@ class Florida:
         """Screened highways with worst-hour volumes by vehicle class."""
         traffic, speed, lanes = raw if raw is not None else self.raw_roads(county, cache)
         if verbose:
-            print(f"{len(traffic)} traffic segments, year {sorted(traffic['YEAR_'].unique())}; {len(speed)} speed segments")
+            print(f"{len(traffic)} traffic segments, year {', '.join(str(int(y)) for y in sorted(traffic['YEAR_'].unique()))}; {len(speed)} speed segments")
         roads = traffic.copy()
         for c in ("AADT", "TruckAADT", "KFCTR"):
             roads[c] = pd.to_numeric(roads[c], errors="coerce")
@@ -124,7 +124,8 @@ class Florida:
         roads = plain_cols(roads)
         lost = roads[roads.speed_mph.isna() & (roads.AADT >= s.min_aadt)]
         if len(lost) and verbose:
-            print(f"Skipped, busy but no posted speed (check that none are highways): {dict(lost.groupby('ROADWAY').AADT.max())}")
+            mx = lost.groupby('ROADWAY').AADT.max().sort_values(ascending=False)
+            print(f"Skipped {len(mx)} busy roads with no posted speed (check that none are highways): " + ", ".join(f"{k} ({int(v):,})" for k, v in mx.items()))
         roads = roads[(roads.speed_mph >= s.min_speed_mph) & (roads.AADT >= s.min_aadt)].explode(index_parts=False)
         roads = roads[roads.length > 1].reset_index(drop=True)
         if not len(roads):
