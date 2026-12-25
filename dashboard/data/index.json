@@ -4,10 +4,10 @@
    "key": "broward",
    "name": "Broward",
    "bbox": [
-    Infinity,
-    Infinity,
-    Infinity,
-    Infinity
+    -80.42495,
+    25.95604,
+    -80.11371,
+    26.32999
    ],
    "summary": {
     "hotspots": 145.0,
@@ -24,10 +24,10 @@
    "key": "escambia",
    "name": "Escambia",
    "bbox": [
-    Infinity,
-    Infinity,
-    Infinity,
-    Infinity
+    -87.3922,
+    30.4139,
+    -87.16288,
+    30.5667
    ],
    "summary": {
     "hotspots": 40.0,
@@ -41,33 +41,13 @@
    "n_homes_shown": 3490
   },
   {
-   "key": "okaloosa",
-   "name": "Okaloosa",
-   "bbox": [
-    Infinity,
-    Infinity,
-    Infinity,
-    Infinity
-   ],
-   "summary": {
-    "hotspots": 16.0,
-    "noisy_units": 238.0,
-    "passing": 7.0,
-    "protected": 112.0,
-    "cost_musd": 5.7,
-    "median_cost_per_unit": 48228.0
-   },
-   "n_hotspots": 16,
-   "n_homes_shown": 880
-  },
-  {
    "key": "orange",
    "name": "Orange",
    "bbox": [
-    Infinity,
-    Infinity,
-    Infinity,
-    Infinity
+    -81.6589,
+    28.34485,
+    -80.96643,
+    28.77653
    ],
    "summary": {
     "hotspots": 193.0,
@@ -82,5 +62,5 @@
   }
  ],
  "home_min_db": 60,
- "version": "0.1.0"
+ "version": "1.0.0"
 }
