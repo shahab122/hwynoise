@@ -127,29 +127,33 @@ button:hover{background:#f3f4f6}
   <p>For each county, the screening estimates worst-hour traffic noise at every home within 300 m of a limited-access highway (posted speed 55 mph or more, AADT 30,000 or more), using FHWA Traffic Noise Model reference emission levels, FDOT traffic counts, the statewide parcel file, existing walls and shielding by rows of homes.</p>
   <p>Unprotected housing units at or above 66 dB(A) are grouped into hotspots. For each hotspot, roadside walls of 10–22 ft and shoulder walls are tested against FDOT criteria (PD&amp;E Manual Part 2, Chapter 18, 2024): at least 5 dB reduction at two or more impacted receptors, the 7 dB design goal, and $64,000 per benefited receptor at $40 per square foot. Ranks come from 500 Monte Carlo draws of model and traffic uncertainty.</p>
   <p>Validated against 863 TNM receptors from three published noise studies: RMSE 4.0 dB(A) in Broward (bias +1.7) and 4.9 dB(A) on SR 429 in Orange County (bias +4.2, largest near the road). The model tends to flag homes rather than miss them.</p>
-  <p class="small">Data: FDOT traffic and roadway characteristics, Florida Department of Revenue parcels, FDOT noise barrier inventory (FGDL). Basemaps © OpenStreetMap contributors, © CARTO, Esri World Imagery.</p>
+  <p class="small">Data: FDOT traffic and roadway characteristics, Florida Department of Revenue parcels, FDOT noise barrier inventory (FGDL). Basemaps: Esri World Light Gray Canvas (Esri, HERE, Garmin, © OpenStreetMap contributors) and Esri World Imagery.</p>
   <button onclick="document.getElementById('about').close()">Close</button>
 </dialog>
 
 <script>
 const BASE = {
-  map: {tiles:["https://a.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png","https://b.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png"], attribution:"© OpenStreetMap contributors © CARTO"},
-  sat: {tiles:["https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}"], attribution:"Esri, Maxar, Earthstar Geographics"}
+  map: {tiles:["https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}"], attribution:"Esri, HERE, Garmin, © OpenStreetMap contributors", maxzoom:16},
+  sat: {tiles:["https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}"], attribution:"Esri, Maxar, Earthstar Geographics", maxzoom:19}
 };
 const C = {pass:"#257de0", fail:"#f47230", "not assessed":"#8a8f98"};
 const fmt = (v,d=0)=> v==null||isNaN(v) ? "–" : Number(v).toLocaleString("en-US",{maximumFractionDigits:d,minimumFractionDigits:d});
 const money = v => v==null||!isFinite(v) ? "–" : "$"+fmt(v);
 const S = {index:null, data:{}, county:"all", cls:new Set(["pass","fail","not assessed"]), grp:new Set(["Ground-level homes","Multi-unit buildings"]), fdot:false, minUnits:0, sortK:"rank", sortDir:1, sel:null, rows:[]};
 
+(function(){ // MapLibre needs WebGL; say so instead of hanging on "Loading…"
+  let ok=false; try{const c=document.createElement("canvas"); ok=!!(c.getContext("webgl2")||c.getContext("webgl"));}catch(e){}
+  if(!ok){document.getElementById("loading").innerHTML='<div style="max-width:360px;text-align:center;line-height:1.5">The map needs WebGL, which this browser has turned off. Try a current Chrome, Edge, Firefox or Safari, or turn on hardware acceleration. The hotspot list and downloads in the left panel still need the map to load.</div>';}
+})();
 const map = new maplibregl.Map({container:"map", style:{version:8,
-  sources:{base:{type:"raster", tiles:BASE.map.tiles, tileSize:256, attribution:BASE.map.attribution, maxzoom:19}},
+  sources:{base:{type:"raster", tiles:BASE.map.tiles, tileSize:256, attribution:BASE.map.attribution, maxzoom:BASE.map.maxzoom}},
   layers:[{id:"base", type:"raster", source:"base"}]}, center:[-82.4,28.2], zoom:5.6, attributionControl:{compact:true}});
 map.addControl(new maplibregl.NavigationControl({showCompass:false}), "top-right");
 map.addControl(new maplibregl.ScaleControl({unit:"imperial"}), "bottom-left");
 
 function setBase(v){
   map.removeLayer("base"); map.removeSource("base");
-  map.addSource("base",{type:"raster", tiles:BASE[v].tiles, tileSize:256, attribution:BASE[v].attribution, maxzoom:19});
+  map.addSource("base",{type:"raster", tiles:BASE[v].tiles, tileSize:256, attribution:BASE[v].attribution, maxzoom:BASE[v].maxzoom});
   map.addLayer({id:"base", type:"raster", source:"base"}, map.getLayer("homes") ? "homes" : "hot-fill");
 }
 document.querySelectorAll("#basemap span").forEach(s=>s.onclick=()=>{document.querySelectorAll("#basemap span").forEach(x=>x.classList.toggle("on",x===s)); setBase(s.dataset.v);});
