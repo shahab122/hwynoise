@@ -1,6 +1,6 @@
 # hwynoise
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25619898.svg)](https://doi.org/10.5281/zenodo.25619898)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25619897.svg)](https://doi.org/10.5281/zenodo.25619897)
 
 Screening of unprotected residential highway noise hotspots, and of the noise walls that could pass state DOT criteria. Florida is the first state.
 
@@ -100,7 +100,7 @@ A national adapter (HPMS traffic, USA Structures buildings, state barrier layers
 
 ## Citation
 
-If you use hwynoise, please cite the paper and the archived code: hwynoise v0.1.0, [doi:10.5281/zenodo.25619898](https://doi.org/10.5281/zenodo.25619898) (see `CITATION.cff`). The paper's own code and validation data are archived separately as florida-noise-hotspots v1.0.0, [doi:10.5281/zenodo.25613512](https://doi.org/10.5281/zenodo.25613512).
+If you use hwynoise, please cite the paper and the version you used (see `CITATION.cff`). All versions: [doi:10.5281/zenodo.25619897](https://doi.org/10.5281/zenodo.25619897), which always resolves to the latest release; v0.3.0: [doi:10.5281/zenodo.25643557](https://doi.org/10.5281/zenodo.25643557); v0.1.0: [doi:10.5281/zenodo.25619898](https://doi.org/10.5281/zenodo.25619898). The paper's own code and validation data are archived separately as florida-noise-hotspots v1.0.0, [doi:10.5281/zenodo.25613512](https://doi.org/10.5281/zenodo.25613512).
 
 ## License
 

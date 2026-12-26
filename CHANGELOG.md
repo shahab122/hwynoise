@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.3.0 (unreleased)
+## 0.3.0 (2026-12-25)
 - Wall openings on roads without access control: side streets (Census TIGER/Line roads, via TIGERweb) and driveways (one per parcel whose nearest street is the road itself, from the full parcel file, at least 25 m apart on each side of the road) cut candidate walls into pieces; openings are 20 m for streets and 8 m for driveways, pieces under 15 m are dropped, and the noise model and costs use the walls with their openings. Roads with partial access control get street openings only. Limited-access roads are unaffected. New module `gaps.py`; settings `wall_gaps`, `gap_street_m`, `gap_driveway_m`, `min_wall_piece_m` and others; the access points are saved as layer `access_points` in `noise_hotspots.gpkg`, and each design reports `wall_openings`.
 - Dashboard: note in the hotspot panel for roads without access control (openings modelled, or wall assumed continuous for older results); opening count in the popup and the CSV.
 - Fix: yes/no columns (FDOT checks) with missing values were exported as text, so the dashboard showed "–" instead of ✓/✗ for Orange and Okaloosa.
