@@ -9,7 +9,7 @@ import shapely
 from shapely.geometry import LineString, Point
 from sklearn.cluster import DBSCAN
 
-from . import noise
+from . import gaps as gaps_mod, noise
 from .settings import FT
 
 
@@ -128,6 +128,10 @@ def design_barriers(run, hid):
         else:
             return dict(hotspot=hid, status=f"no room for a wall (homes {g.dist.min():.0f} m from centerline)"), None
 
+    access = g.road_access.mode().iloc[0] if "road_access" in g else "not recorded"
+    gapped = s.wall_gaps and getattr(run, "gaps", None) is not None and access in gaps_mod.STREET_GAPS
+    openings = {}
+
     def wall(ext):
         st = np.arange(lo - ext, hi + ext + 1, 20.)
         st = st if len(st) > 1 else np.array([lo - 10, hi + 10])
@@ -137,7 +141,11 @@ def design_barriers(run, hid):
         f = [same[i].interpolate(same[i].project(b)) for i, b in zip(k, q)]
         xy = np.array([(p.x, p.y) for p in f]) + offset * nrm
         keep = np.r_[True, np.hypot(*np.diff(xy, axis=0).T) > 1]
-        return LineString(xy[keep]) if keep.sum() > 1 else None
+        w = LineString(xy[keep]) if keep.sum() > 1 else None
+        if gapped:
+            w, n = gaps_mod.cut_wall(w, run.gaps, s)
+            openings[ext] = n
+        return w
 
     back = max(g.dist.median() - offset, 0)                       # typical distance from homes to the wall
     exts = sorted({*s.barrier_extensions_m, *(min(k * back, s.max_extension_m) for k in s.barrier_extension_factors)})
@@ -159,6 +167,7 @@ def design_barriers(run, hid):
                      ok_noise=R.units[ben & R.impacted].sum() >= cr.min_impacted_benefited, ok_goal=il.max() >= cr.design_goal_db)
             d["ok_cost"] = d["cost_per_benefited"] <= cr.max_cost_per_benefited
             d["impacted_protected"] = R.units[ben & R.impacted].sum()
+            d["wall_openings"] = openings.get(ext, 0)
             tried.append((d, w))
     if not tried:
         return dict(hotspot=hid, status="no room for a wall"), None
@@ -184,7 +193,7 @@ def design_all(run):
         ds.append(d)
         walls.append(w)
     design = gpd.GeoDataFrame(ds, geometry=walls, crs=run.crs)
-    for c in ("mount", "impacted_protected", "designs_passing", "benefited_units", "cost_per_benefited", "cost", "height_ft", "length_ft", "max_reduction"):
+    for c in ("mount", "impacted_protected", "designs_passing", "wall_openings", "benefited_units", "cost_per_benefited", "cost", "height_ft", "length_ft", "max_reduction"):
         if c not in design:
             design[c] = np.nan
     if "road_access" not in hot:

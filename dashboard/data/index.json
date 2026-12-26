@@ -53,9 +53,9 @@
     "hotspots": 16.0,
     "noisy_units": 238.0,
     "passing": 7.0,
-    "protected": 112.0,
-    "cost_musd": 5.7,
-    "median_cost_per_unit": 48228.0
+    "protected": 96.0,
+    "cost_musd": 5.6,
+    "median_cost_per_unit": 59677.0
    },
    "n_hotspots": 16,
    "n_homes_shown": 880
@@ -82,5 +82,5 @@
   }
  ],
  "home_min_db": 60,
- "version": "0.2.0"
+ "version": "0.3.0"
 }

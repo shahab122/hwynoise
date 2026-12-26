@@ -86,3 +86,15 @@ def test_limited_roads_only(tmp_path):
     from hwynoise.states.florida import NoHighways
     with pytest.raises(NoHighways):
         Florida().roads(c, None, replace(Settings(), road_access="limited"), raw=(traffic, speed, lanes), access=none, verbose=False)
+
+
+def test_export_keeps_yes_no_with_gaps(tmp_path):
+    import json
+    import geopandas as gpd
+    import pandas as pd
+    from shapely.geometry import Point
+    from hwynoise.export import clean, write
+    g = gpd.GeoDataFrame(dict(ok=pd.Series(["True", float("nan"), "False"], dtype="str")), geometry=[Point(500000, 3370000)] * 3, crs=26916)
+    write(clean(g), tmp_path / "x.geojson")
+    vals = [f["properties"]["ok"] for f in json.load(open(tmp_path / "x.geojson"))["features"]]
+    assert vals == [True, None, False]

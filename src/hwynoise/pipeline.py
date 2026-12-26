@@ -11,7 +11,7 @@ import numpy as np
 import pandas as pd
 import geopandas as gpd
 
-from . import analysis, homes as homes_mod, noise, outputs, states, validate as val_mod
+from . import analysis, gaps as gaps_mod, homes as homes_mod, noise, outputs, states, validate as val_mod
 from .arcgis import Cache
 from .geo import check_proj
 from .settings import Settings, for_state
@@ -41,6 +41,7 @@ class Run:
     val: Any = None
     val_scores: Any = None
     out: Path = None
+    gaps: gpd.GeoDataFrame = None
     timings: dict = field(default_factory=dict)
 
     @property
@@ -100,6 +101,12 @@ def run_county(county: str, state: str = "FL", area: str = "county", root="hwyno
                                                 retry_missing=retry_missing_tiles, verbose=verbose)
         barriers_raw = ad.barriers(run.roads, c, cache, verbose=verbose)
     run.homes = homes_mod.build(parcels, run.roads, s, c.crs, verbose)
+    if s.wall_gaps and not synthetic and run.roads.road_access.isin(gaps_mod.STREET_GAPS).any():
+        try:
+            side = gaps_mod.side_roads(run.roads, c.crs, cache, verbose)
+            run.gaps = gaps_mod.access_points(run.roads, side, getattr(ad, "raw_parcels", None), s, verbose)
+        except Exception as e:
+            print("Side streets could not be downloaded, so walls on roads without access control are assumed continuous:", e)
     run.built, run.recommended = analysis.split_barriers(barriers_raw, c.crs, s.default_barrier_ft)
     h = run.homes
     if verbose:

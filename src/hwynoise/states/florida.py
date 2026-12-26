@@ -268,6 +268,7 @@ class Florida:
                   "Run again later; only the missing tiles will be requested.")
         missing = gpd.GeoDataFrame(geometry=failed, crs=crs)
         raw = plain_cols(pd.concat(parts, ignore_index=True).drop_duplicates("PARCEL_ID"))
+        self.raw_parcels = raw            # every parcel, residential or not: used to place driveways
         return self.standard_parcels(raw), missing
 
     @staticmethod

@@ -54,8 +54,10 @@ def wall_segments(geoms, heights_ft):
     """Split walls into straight pieces: x1, y1, x2, y2, height (m)."""
     out = []
     for ln, hh in zip(geoms, heights_ft):
-        c = np.asarray(ln.simplify(1).coords)[:, :2]
-        out.append(np.column_stack([c[:-1], c[1:], np.full(len(c) - 1, hh * FT)]))
+        for part in shapely.get_parts(ln):          # a wall with openings is several pieces
+            c = np.asarray(part.simplify(1).coords)[:, :2]
+            if len(c) > 1:
+                out.append(np.column_stack([c[:-1], c[1:], np.full(len(c) - 1, hh * FT)]))
     return np.vstack(out) if out else NO_WALLS.copy()
 
 

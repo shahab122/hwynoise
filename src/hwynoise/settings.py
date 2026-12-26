@@ -47,6 +47,18 @@ class Settings:
     # "all": every road meeting the speed and traffic rule (the paper's rule).
     # "limited": only roads FDOT records as full or partial access control, plus roads it has no record for.
     road_access: str = "all"
+    # Openings in walls along roads without access control (side streets and driveways; see gaps.py)
+    wall_gaps: bool = True
+    gap_street_m: float = 20.0          # opening for a side street (pavement plus curb returns)
+    gap_driveway_m: float = 8.0         # opening for a driveway
+    min_wall_piece_m: float = 15.0      # shorter pieces between openings are not built
+    gap_corridor_m: float = 25.0        # side streets are found where they enter this distance of the centerline
+    gap_connector_m: float = 120.0      # how far out a side street is followed to see which walls it crosses
+    gap_parallel_m: float = 60.0        # a road inside the corridor for longer than this runs along it, not into it
+    gap_min_angle_deg: float = 35.0     # side streets meet the road at least this steeply
+    driveway_frontage_m: float = 45.0   # parcels this close to the centerline can front the road
+    driveway_corner_m: float = 10.0     # a local street this much farther away still counts as the parcel's access
+    driveway_spacing_m: float = 25.0    # driveways on the same side of the road are at least this far apart
 
     # Receptors and traffic (ASSUMPTIONS)
     receptor_buffer_m: float = 300        # only homes within this distance of a highway

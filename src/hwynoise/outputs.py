@@ -27,6 +27,8 @@ def save_files(run, out: Path):
         run.missed.to_file(gpkg, layer="missed_fdot_stretches")
     if len(run.missing_tiles):
         run.missing_tiles.to_file(gpkg, layer="missing_parcel_tiles")
+    if getattr(run, "gaps", None) is not None and len(run.gaps):
+        run.gaps.to_file(gpkg, layer="access_points")
     run.design.drop(columns="geometry").to_csv(out / "hotspot_ranking.csv", index=False)
     run.check.to_csv(out / "fdot_check.csv", index=False)
     run.summary.to_csv(out / "summary_by_group.csv")

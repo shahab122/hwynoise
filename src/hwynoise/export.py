@@ -11,7 +11,7 @@ from pathlib import Path
 import numpy as np, pandas as pd, geopandas as gpd
 
 HOME_MIN_DB = 60          # homes below this level are left out of the map
-KEEP = ["hotspot", "rank", "group", "group_rank", "group_top10_share", "status", "passes", "ROADWAY", "road_access", "side",
+KEEP = ["hotspot", "rank", "group", "group_rank", "group_top10_share", "status", "passes", "ROADWAY", "road_access", "wall_openings", "side",
         "impacted_units", "units_p05", "units_p95", "mean_leq", "max_leq", "nearest_m", "multi_unit_share",
         "mobile_home_share", "high_rise_share", "mount", "height_ft", "length_ft", "cost", "benefited_units",
         "impacted_protected", "cost_per_benefited", "max_reduction", "fdot_recommended", "ok_noise", "ok_goal", "ok_cost"]
@@ -28,6 +28,10 @@ def clean(df):
         if c == "geometry": continue
         if df[c].dtype.kind == "f": df[c] = df[c].round(3)
         if df[c].dtype == bool: df[c] = df[c].astype(bool)
+        if df[c].dtype == object or pd.api.types.is_string_dtype(df[c]):   # yes/no columns with gaps come back as text
+            v = df[c].dropna().astype(str)
+            if len(v) and v.isin(["True", "False"]).all():
+                df[c] = df[c].map(lambda x: pd.NA if pd.isna(x) else str(x) == "True").astype("boolean")
     return df.replace([np.inf, -np.inf], np.nan)
 
 def lonlat(gdf):
